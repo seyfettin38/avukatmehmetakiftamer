@@ -1,0 +1,28 @@
+{
+  "egitim": "Trabzon Üniversitesi · Hukuk Fakültesi, 2023",
+  "mezuniyet_yili": "2023",
+  "universite": "Trabzon Üniversitesi",
+  "fakulte": "Hukuk Fakültesi",
+  "pozisyon": "Avukat · Kayseri Barosu",
+  "foto": "/assets/akif.webp",
+  "alinti": "İnsanın olduğu yerde uyuşmazlığın varlığı kaçınılmazdır; önemli olan o uyuşmazlığı hukukun aydınlığında çözmektir.",
+  "kisa_tanitim": "Av. Mehmet Akif Tamer, Kayseri Barosu'na kayıtlı, AS Hukuk Ofisi bünyesinde bireysel ve kurumsal müvekkillere ceza, aile, iş, icra, gayrimenkul ve ticaret hukuku alanlarında hizmet veren bir hukuk insanıdır.",
+  "biyografi": [
+    "Lisans eğitimimi <strong>Trabzon Üniversitesi Hukuk Fakültesi'nde 2023 yılında</strong> tamamladıktan sonra Kayseri Barosu bünyesinde mesleğe başladım. Bugün Kocasinan ilçesindeki Boğaziçi Plaza'da bulunan AS Hukuk Ofisi'nde; bireysel ve kurumsal müvekkillerime, hukukun pek çok alanında danışmanlık ve dava takibi hizmeti sunmaktayım.",
+    "Mesleki yaklaşımımın temelinde <strong>üç ilke</strong> bulunur: müvekkilimi süreç boyunca eksiksiz ve sade bir dille bilgilendirmek; her dosyada öncelikle riski hukuken doğru çerçevelemek; ve gizliliği müvekkil ilişkisinin asgari değil azami şartı olarak kabul etmek.",
+    "Yargıtay ve Anayasa Mahkemesi içtihatlarını yakından takip ederek; <strong>teorik bilgiyi mahkeme pratiğine taşıyan</strong>, mevzuattaki güncel değişiklikleri dosyanıza zamanında yansıtan bir hukuki destek sağlamak temel hedefimdir.",
+    "Avukatlık ücreti müvekkille baştan, yazılı ve net bir şekilde belirlenir. Müvekkilin hangi aşamada ne ödeyeceğini bilmesi, hak arama sürecinin sağlıklı yürümesi için zorunludur."
+  ],
+  "ozellikler": [
+    {"baslik": "Tam Gizlilik", "aciklama": "KVKK uyumlu, müvekkil bilgilerinin titizlikle korunması.", "ikon": "shield-check"},
+    {"baslik": "Hızlı Dönüş", "aciklama": "Aynı gün içinde geri dönüş, sürecin düzenli paylaşımı.", "ikon": "clock"},
+    {"baslik": "Yazılı Ücretlendirme", "aciklama": "Avukatlık ücreti baştan, yazılı ve şeffaf belirlenir.", "ikon": "doc"},
+    {"baslik": "Aktif Takip", "aciklama": "UYAP üzerinden dosya hareketlerinin günlük takibi.", "ikon": "activity"}
+  ],
+  "prensipler": [
+    {"numara": "01", "baslik": "Müvekkil Önceliği", "aciklama": "Her görüşmede, dava sonucundan önce müvekkilin sürecini anlaması esas alınır. Hukuki dili müvekkilin diline çeviririz."},
+    {"numara": "02", "baslik": "Risk Yönetimi", "aciklama": "Dilekçeden önce dosyanın hukuki riski ölçülür; alternatif yollar açıkça tartışılır. Sürpriz olmadan ilerleriz."},
+    {"numara": "03", "baslik": "Bilgilendirme Disiplini", "aciklama": "UYAP üzerinden her hareket takip edilir; gelişmeler aynı gün müvekkille paylaşılır. Süreç şeffaftır."},
+    {"numara": "04", "baslik": "Sınırlı Dosya, Etkin Takip", "aciklama": "Aynı anda alınabilecek dosya sayısı bilinçli olarak sınırlanır; her dosya gerçek bir özen ister."}
+  ]
+}

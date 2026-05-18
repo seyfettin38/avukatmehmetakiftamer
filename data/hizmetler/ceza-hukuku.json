@@ -1,0 +1,116 @@
+{
+  "slug": "ceza-hukuku",
+  "sira": "02",
+  "baslik": "Ceza Hukuku",
+  "ikon": "shield",
+  "seo_baslik": "Kayseri Ceza Avukatı | Av. Mehmet Akif Tamer",
+  "seo_aciklama": "Kayseri'de ceza hukuku alanında profesyonel müdafilik ve mağdur vekilliği. AS Hukuk Ofisi.",
+  "kisa_aciklama": "Soruşturma ve kovuşturma aşamasında müdafilik ve müşteki vekilliği; ağır ceza süreçlerinin titiz takibi.",
+  "alt_basliklar": [
+    "Şüpheli / sanık müdafiliği",
+    "Mağdur vekilliği & müdahillik",
+    "Tutukluluk itirazları, adli kontrol",
+    "İstinaf, temyiz ve infaz"
+  ],
+  "giris": "Soruşturma aşamasından infaza kadar, ceza yargılamasının her safhasında müdafilik ve müşteki vekilliği hizmeti sunmaktayız.",
+  "icerik": [
+    {
+      "tip": "p",
+      "metin": "Ceza hukuku, kişinin <strong>özgürlüğünün doğrudan tartışıldığı</strong> bir hukuk alanıdır. Bir ifadenin nasıl alındığından, dilekçenin nasıl yazıldığına; tutukluluk itirazının zamanında yapılıp yapılmadığından, tanıkların doğru sorgulanmasına kadar her detay sonucu belirleyebilir."
+    },
+    {
+      "tip": "p",
+      "metin": "AS Hukuk Ofisi olarak Kayseri'de soruşturma aşamasından itibaren şüphelilere ve sanıklara müdafilik; suçtan zarar gören kişilere ise müşteki vekilliği hizmeti sunmaktayız."
+    },
+    {
+      "tip": "h2",
+      "metin": "Soruşturma Aşaması"
+    },
+    {
+      "tip": "p",
+      "metin": "Soruşturma, Cumhuriyet Başsavcılığı'nın suç şüphesini öğrendiği anla iddianamenin düzenlendiği an arasında geçen süreçtir. Bu aşamada şüpheli olarak ifade vermeye çağrılan kişinin yanında bir <strong>müdafii bulundurma hakkı vardır</strong>."
+    },
+    {
+      "tip": "list",
+      "ogeler": [
+        "Karakolda veya savcılıkta ifade alma süreci",
+        "Yakalama, gözaltı ve kollukla işlemler",
+        "Tutuklama tedbirine ve adli kontrole karşı itiraz",
+        "Arama, el koyma ve teknik takip kararlarına itiraz",
+        "Kovuşturmaya yer olmadığına dair karara karşı itiraz"
+      ]
+    },
+    {
+      "tip": "callout",
+      "metin": "İfade verirken yapılan tek bir hatalı beyan, ileride yıllarca süren bir yargılamanın temelini oluşturabilir."
+    },
+    {
+      "tip": "h2",
+      "metin": "Kovuşturma Aşaması"
+    },
+    {
+      "tip": "h3",
+      "metin": "Ağır Ceza Mahkemesi"
+    },
+    {
+      "tip": "p",
+      "metin": "Kayseri Ağır Ceza Mahkemeleri <strong>cezası 10 yıldan fazla hapis cezasını gerektiren</strong> ya da kanunla özel olarak ağır cezada görülmesi belirlenmiş suçlara bakar."
+    },
+    {
+      "tip": "h3",
+      "metin": "Asliye Ceza Mahkemesi"
+    },
+    {
+      "tip": "p",
+      "metin": "Tehdit, hakaret, kasten yaralama (basit), dolandırıcılık, hırsızlık gibi suçlar bu mahkemenin görev alanına girer."
+    },
+    {
+      "tip": "h2",
+      "metin": "Sık Karşılaşılan Suçlar"
+    },
+    {
+      "tip": "list",
+      "ogeler": [
+        "Kasten yaralama, tehdit, hakaret suçları",
+        "Hırsızlık, dolandırıcılık, güveni kötüye kullanma",
+        "Trafik güvenliğini tehlikeye sokma, taksirle yaralama",
+        "Uyuşturucu madde imal/ticareti veya kullanım suçları",
+        "Aile içi şiddet, kasten yaralama",
+        "Cinsel saldırı, cinsel taciz (mağdur vekilliği)",
+        "Resmi belgede sahtecilik",
+        "Bilişim suçları, sosyal medya üzerinden işlenen suçlar"
+      ]
+    },
+    {
+      "tip": "h2",
+      "metin": "Kanun Yolları"
+    },
+    {
+      "tip": "p",
+      "metin": "İlk derece mahkemesi kararına karşı, kararın tebliğinden itibaren <strong>7 gün içinde</strong> istinaf yoluna başvurulabilir. Bölge adliye mahkemesi kararına karşı kanunda öngörülen hallerde Yargıtay'a temyiz başvurusunda bulunulur."
+    },
+    {
+      "tip": "info",
+      "baslik": "7 Günlük İstinaf Süresi",
+      "metin": "Ceza yargılamasında istinaf süresi 7 gün gibi kısa bir süredir. Karar verildiği gün avukatınızla iletişime geçerek istinaf gerekçelerinin zamanında ve usulüne uygun hazırlanması zorunludur."
+    },
+    {
+      "tip": "h2",
+      "metin": "Hizmet Kapsamımız"
+    },
+    {
+      "tip": "list",
+      "ogeler": [
+        "Soruşturma aşamasında şüpheli müdafiliği",
+        "İfade alma süreçlerinde refakat",
+        "Tutukluluk itirazı ve tahliye talepleri",
+        "Kovuşturma aşamasında sanık müdafiliği",
+        "Mağdur ve katılan vekilliği",
+        "İstinaf ve temyiz dilekçelerinin hazırlanması",
+        "Anayasa Mahkemesi bireysel başvurusu",
+        "İnfaz hukuku işlemleri",
+        "Adli sicil kaydı silme talepleri"
+      ]
+    }
+  ]
+}

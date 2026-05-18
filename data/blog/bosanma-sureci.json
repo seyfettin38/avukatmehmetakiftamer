@@ -1,0 +1,76 @@
+{
+  "slug": "bosanma-sureci",
+  "baslik": "Kayseri'de Boşanma Davası Süreci Nasıl İşler?",
+  "kategori": "Aile Hukuku",
+  "ikon": "users",
+  "tarih": "2026-05-15",
+  "tarih_goster": "Güncel — 2026",
+  "ozet": "Anlaşmalı ve çekişmeli boşanma davaları arasındaki farklar, Kayseri Aile Mahkemelerinde tipik süreç, nafaka türleri ve velayet kriterlerine dair bilinmesi gerekenler.",
+  "seo_aciklama": "Kayseri Aile Mahkemelerinde anlaşmalı ve çekişmeli boşanma süreçleri, nafaka, velayet ve mal paylaşımı süreçlerine dair detaylı rehber.",
+  "icerik": [
+    {
+      "tip": "p",
+      "metin": "Boşanma davası, hayatın yön değiştirdiği bir andır. Hem duygusal hem hukuki olarak yorucu olan bu süreçte atılan her adımın geri dönülmez sonuçları olabilir."
+    },
+    {
+      "tip": "h2",
+      "metin": "Boşanma Davası Nerede Açılır?"
+    },
+    {
+      "tip": "p",
+      "metin": "Türk Medeni Kanunu m. 168 uyarınca boşanma davasında yetkili mahkeme; eşlerden birinin yerleşim yeri veya davadan önce son altı aydan beri birlikte oturdukları yer mahkemesidir. Kayseri'de ikamet eden eşler için <strong>Kayseri Aile Mahkemeleri</strong> yetkilidir."
+    },
+    {
+      "tip": "h2",
+      "metin": "Anlaşmalı Boşanma"
+    },
+    {
+      "tip": "p",
+      "metin": "Anlaşmalı boşanma için iki temel şart aranır: <strong>en az 1 yıl evli kalmış olmak</strong> ve boşanma ile boşanmanın sonuçları (nafaka, velayet, mal paylaşımı) konusunda eşlerin tam mutabakat içinde olması."
+    },
+    {
+      "tip": "p",
+      "metin": "Eşler ortak hazırladıkları bir <strong>anlaşmalı boşanma protokolü</strong> ile dava açar. Kayseri'de anlaşmalı boşanma davaları tipik olarak 1 ila 3 ay arasında sonuçlanır."
+    },
+    {
+      "tip": "h2",
+      "metin": "Çekişmeli Boşanma"
+    },
+    {
+      "tip": "p",
+      "metin": "Taraflardan biri boşanmak istemediğinde veya boşanma şartlarında anlaşamadıklarında çekişmeli boşanma davası açılır."
+    },
+    {
+      "tip": "list",
+      "ogeler": [
+        "Evlilik birliğinin temelinden sarsılması (en yaygın sebep)",
+        "Zina",
+        "Hayata kast, pek kötü veya onur kırıcı davranış",
+        "Suç işleme ve haysiyetsiz hayat sürme",
+        "Terk",
+        "Akıl hastalığı"
+      ]
+    },
+    {
+      "tip": "p",
+      "metin": "Çekişmeli boşanma davaları <strong>1 ila 3 yıl arasında</strong> sürebilir."
+    },
+    {
+      "tip": "callout",
+      "metin": "Çekişmeli boşanma davalarında kusurun ispatı belirleyicidir. Tanık ifadeleri, mesajlaşma kayıtları, sosyal medya paylaşımları sürecin sonucunu büyük ölçüde etkiler."
+    },
+    {
+      "tip": "h2",
+      "metin": "Boşanmanın Mali Sonuçları"
+    },
+    {
+      "tip": "p",
+      "metin": "Boşanmada üç tür nafaka söz konusu olabilir: <strong>tedbir nafakası, iştirak nafakası, yoksulluk nafakası</strong>."
+    },
+    {
+      "tip": "info",
+      "baslik": "Süreyi Kaçırmayın",
+      "metin": "Zina ve hayata kast gibi özel sebeplere dayalı boşanma davalarında hak düşürücü süreler vardır (6 ay - 5 yıl)."
+    }
+  ]
+}

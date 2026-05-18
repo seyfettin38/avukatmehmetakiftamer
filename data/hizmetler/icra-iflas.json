@@ -1,0 +1,98 @@
+{
+  "slug": "icra-iflas",
+  "sira": "04",
+  "baslik": "İcra & İflas Hukuku",
+  "ikon": "grid",
+  "seo_baslik": "Kayseri İcra & İflas Avukatı | Av. Mehmet Akif Tamer",
+  "seo_aciklama": "Kayseri'de icra hukuku, alacak tahsili, ilamlı/ilamsız icra takipleri, haciz, iflas ve konkordato süreçleri.",
+  "kisa_aciklama": "Alacak tahsili, ilamlı/ilamsız icra takipleri, haciz işlemleri ve borca itiraz süreçleri.",
+  "alt_basliklar": [
+    "İlamlı / ilamsız takipler",
+    "Haciz ve muhafaza işlemleri",
+    "İtirazın iptali / kaldırılması",
+    "İflas takipleri, konkordato"
+  ],
+  "giris": "Alacak tahsilinden iflas yargılamasına; ilamlı ve ilamsız icra takipleri, haciz işlemleri, borca itiraz süreçleri ve konkordato konularında etkin avukatlık hizmeti.",
+  "icerik": [
+    {
+      "tip": "p",
+      "metin": "İcra ve iflas hukuku, alacak ve borç ilişkilerinin nihai çözüm noktasıdır. Doğru icra takibi başlatılmadığında, eldeki güçlü bir alacak dahi zaman içinde değerini yitirebilir."
+    },
+    {
+      "tip": "p",
+      "metin": "AS Hukuk Ofisi olarak Kayseri İcra Daireleri ve İcra Hukuk/Ceza Mahkemelerinde alacaklı ve borçlu taraflarına icra takibi başlatma, itiraz, dava açma ve haciz işlemlerinde danışmanlık ve temsil hizmeti veriyoruz."
+    },
+    {
+      "tip": "h2",
+      "metin": "İcra Takibi Türleri"
+    },
+    {
+      "tip": "h3",
+      "metin": "İlamsız İcra Takibi"
+    },
+    {
+      "tip": "p",
+      "metin": "En yaygın takip türüdür. Bir mahkeme kararına gerek olmaksızın, alacaklı doğrudan icra dairesine başvurarak takibe geçebilir. Borçlu, ödeme emrini tebellüğ ettikten sonra <strong>7 gün içinde</strong> itiraz edebilir."
+    },
+    {
+      "tip": "h3",
+      "metin": "İlamlı İcra Takibi"
+    },
+    {
+      "tip": "p",
+      "metin": "Mahkeme kararı, arabuluculuk anlaşma belgesi veya senet niteliğindeki diğer belgelere dayalı takip. Borçlunun itiraz hakkı sınırlıdır."
+    },
+    {
+      "tip": "h3",
+      "metin": "Kambiyo Senetlerine Özgü Takip"
+    },
+    {
+      "tip": "p",
+      "metin": "Çek, bono ve poliçeye dayalı alacaklar için özel bir takip yolu."
+    },
+    {
+      "tip": "callout",
+      "metin": "Borçluya tebliğ edilen ödeme emrine itiraz süresi yalnızca 7 gündür. Bu süre kaçırıldığında takip kesinleşir."
+    },
+    {
+      "tip": "h2",
+      "metin": "Haciz İşlemleri"
+    },
+    {
+      "tip": "p",
+      "metin": "Haciz konulabilecek mallar arasında menkul mallar, gayrimenkul, banka hesapları, maaş (1/4 oranında), alacaklar yer alır."
+    },
+    {
+      "tip": "h2",
+      "metin": "İhtiyati Haciz"
+    },
+    {
+      "tip": "p",
+      "metin": "Alacaklı, borçlunun mal kaçırma şüphesi varsa veya alacağın tahsili tehlikedeyse, dava açmadan önce mahkemeden <strong>ihtiyati haciz kararı</strong> isteyebilir."
+    },
+    {
+      "tip": "info",
+      "baslik": "Zaman Önemlidir",
+      "metin": "Alacak tahsilinde zamana karşı yarış vardır. Borçlu mal kaçırmadan, gerekirse ihtiyati haciz kararıyla takibin sağlam başlatılması müvekkilin lehine büyük fark yaratır."
+    },
+    {
+      "tip": "h2",
+      "metin": "Hizmet Kapsamımız"
+    },
+    {
+      "tip": "list",
+      "ogeler": [
+        "İlamlı ve ilamsız icra takibi başlatma",
+        "Çek, bono, senet takipleri",
+        "Ödeme emrine itiraz",
+        "İtirazın iptali ve kaldırılması davaları",
+        "Menfi tespit ve istirdat davaları",
+        "Haciz, muhafaza, satış işlemleri",
+        "İhtiyati haciz talepleri",
+        "İcra ceza şikayetleri",
+        "Tasarrufun iptali davaları",
+        "İflas, iflasın ertelenmesi ve konkordato"
+      ]
+    }
+  ]
+}

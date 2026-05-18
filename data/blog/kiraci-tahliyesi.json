@@ -1,0 +1,69 @@
+{
+  "slug": "kiraci-tahliyesi",
+  "baslik": "Kiracının Tahliyesi: 2026 İtibarıyla Yasal Yollar",
+  "kategori": "Kira Hukuku",
+  "ikon": "home",
+  "tarih": "2026-04-28",
+  "tarih_goster": "Güncel — 2026",
+  "ozet": "Türk Borçlar Kanunu kapsamında ev sahibinin kiracıyı tahliye edebileceği başlıca durumlar, ihtarname zorunluluğu ve dava süresine dair pratik bilgiler.",
+  "seo_aciklama": "Türk Borçlar Kanunu kapsamında kiracının tahliyesinin mümkün olduğu durumlar, ihtarname süreçleri ve tahliye davasının aşamaları.",
+  "icerik": [
+    {
+      "tip": "p",
+      "metin": "Türk Borçlar Kanunu, kiracıya geniş bir koruma sağlar. Ev sahibi, kiracıyı dilediği zaman ve dilediği sebeple çıkaramaz; <strong>yalnızca kanunda sayılı sebeplerle</strong> tahliye davası açabilir."
+    },
+    {
+      "tip": "h2",
+      "metin": "Tahliye Sebepleri"
+    },
+    {
+      "tip": "h3",
+      "metin": "1. İhtiyaç Nedeniyle Tahliye"
+    },
+    {
+      "tip": "p",
+      "metin": "Ev sahibi; kendisi, eşi, altsoyu, üstsoyu veya bakmakla yükümlü olduğu kişiler için konut veya işyeri ihtiyacı olduğunu ispatlayarak tahliye davası açabilir."
+    },
+    {
+      "tip": "h3",
+      "metin": "2. Yeniden İnşa ve Esaslı Onarım"
+    },
+    {
+      "tip": "p",
+      "metin": "Taşınmazın yeniden inşa edilmesi veya esaslı şekilde onarılması gerekiyorsa tahliye istenebilir."
+    },
+    {
+      "tip": "h3",
+      "metin": "3. Yeni Malikin İhtiyacı"
+    },
+    {
+      "tip": "p",
+      "metin": "Taşınmazı satın alan yeni malik, edinme tarihinden itibaren <strong>1 ay içinde kiracıya bildirimde bulunmak</strong> şartıyla, edinme tarihinden itibaren <strong>6 ay sonra</strong> ihtiyaç sebebiyle tahliye davası açabilir."
+    },
+    {
+      "tip": "h3",
+      "metin": "4. İki Haklı İhtar"
+    },
+    {
+      "tip": "p",
+      "metin": "Bir yıllık kira döneminde kira bedelinin ödenmemesi nedeniyle kiracıya iki haklı ihtar gönderilmişse, bu kira yılının bitiminden itibaren 1 ay içinde tahliye davası açılabilir."
+    },
+    {
+      "tip": "h3",
+      "metin": "5. 10 Yıllık Uzama Süresi Sonu"
+    },
+    {
+      "tip": "p",
+      "metin": "10 yıllık uzama süresinin dolmasının ardından ev sahibi, hiçbir sebep göstermeksizin <strong>3 ay önceden bildirimde bulunmak şartıyla</strong> sözleşmeyi sona erdirebilir."
+    },
+    {
+      "tip": "callout",
+      "metin": "İhtiyaç sebebiyle tahliye davasını kazanan ev sahibi, taşınmazı 3 yıl boyunca haklı sebep olmaksızın bir başkasına kiraya veremez."
+    },
+    {
+      "tip": "info",
+      "baslik": "İhtarname Şart",
+      "metin": "Tahliye davası açmadan önce kiracıya noter aracılığıyla ihtarname gönderilmesi büyük çoğunluk durumda hukuki bir zorunluluktur."
+    }
+  ]
+}

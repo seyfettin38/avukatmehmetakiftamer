@@ -1,0 +1,96 @@
+{
+  "slug": "is-hukuku",
+  "sira": "03",
+  "baslik": "İş Hukuku",
+  "ikon": "briefcase",
+  "seo_baslik": "Kayseri İş Hukuku Avukatı | Av. Mehmet Akif Tamer",
+  "seo_aciklama": "Kayseri'de iş hukuku alanında işçi ve işveren danışmanlığı: kıdem, ihbar, işe iade, iş kazası.",
+  "kisa_aciklama": "İşçi-işveren uyuşmazlıkları, kıdem ve ihbar tazminatı, iş kazaları ve SGK süreçleri.",
+  "alt_basliklar": [
+    "Kıdem, ihbar, fazla mesai",
+    "İşe iade davaları",
+    "İş kazası, meslek hastalığı tazminatı",
+    "Zorunlu arabuluculuk süreçleri"
+  ],
+  "giris": "İşçi-işveren uyuşmazlıklarında çözüm odaklı yaklaşım: kıdem ve ihbar tazminatı, işe iade, iş kazası, fazla mesai alacakları ve zorunlu arabuluculuk süreçleri.",
+  "icerik": [
+    {
+      "tip": "p",
+      "metin": "İş hukuku, hayatın en uzun döneminde içinde bulunduğumuz çalışma ilişkilerini düzenleyen, güncel mevzuat değişikliklerine en sık konu olan alanlardan biridir."
+    },
+    {
+      "tip": "p",
+      "metin": "AS Hukuk Ofisi olarak işçilere kıdem, ihbar, fazla mesai gibi alacaklarının tahsilinde; işverenlere ise risk yönetimi ve uyum süreçlerinde danışmanlık vermekteyiz."
+    },
+    {
+      "tip": "h2",
+      "metin": "İşçinin Temel Hakları"
+    },
+    {
+      "tip": "h3",
+      "metin": "Kıdem Tazminatı"
+    },
+    {
+      "tip": "p",
+      "metin": "İş sözleşmesinin belirli sebeplerle sona ermesi halinde, en az <strong>1 yıllık çalışması bulunan</strong> işçiye, çalıştığı her tam yıl için 30 günlük brüt ücreti tutarında ödenen tazminattır."
+    },
+    {
+      "tip": "h3",
+      "metin": "İhbar Tazminatı"
+    },
+    {
+      "tip": "p",
+      "metin": "Belirsiz süreli iş sözleşmesinin önel verilmeden feshedilmesi halinde, karşı tarafa ödenen tazminattır. Önel süreleri kıdeme göre 2 ila 8 hafta arasında değişir."
+    },
+    {
+      "tip": "h3",
+      "metin": "Fazla Mesai"
+    },
+    {
+      "tip": "p",
+      "metin": "Haftalık 45 saati aşan çalışmalar fazla mesai olup, normal saatlik ücretin <strong>%50 zamlı</strong> hesaplanır."
+    },
+    {
+      "tip": "h2",
+      "metin": "İşe İade Davaları"
+    },
+    {
+      "tip": "p",
+      "metin": "30+ kişi çalıştıran işyerinde, en az 6 ay kıdeme sahip, belirsiz süreli sözleşmeli işçiler, iş akdinin haksız feshi durumunda işe iade davası açma hakkına sahiptir."
+    },
+    {
+      "tip": "callout",
+      "metin": "İşe iade davası, fesih bildiriminin tebliğinden itibaren 1 ay içinde önce arabulucuya başvuru ile başlatılmalıdır. Süreyi kaçırmak hakkın kaybına yol açar."
+    },
+    {
+      "tip": "h2",
+      "metin": "Zorunlu Arabuluculuk"
+    },
+    {
+      "tip": "p",
+      "metin": "7036 sayılı kanun gereği, işçilik alacakları ve işe iade uyuşmazlıklarında dava açmadan önce arabulucuya başvurmak <strong>zorunludur</strong>."
+    },
+    {
+      "tip": "info",
+      "baslik": "Süreleri Kaçırmayın",
+      "metin": "İş hukukunda birçok hak için kısa zamanaşımı süreleri öngörülmüştür. Fazla mesai alacakları için zamanaşımı 5 yıl, işe iade için arabulucuya başvuru süresi yalnızca 1 aydır."
+    },
+    {
+      "tip": "h2",
+      "metin": "Hizmet Kapsamımız"
+    },
+    {
+      "tip": "list",
+      "ogeler": [
+        "Kıdem ve ihbar tazminatı davaları",
+        "İşe iade davaları",
+        "Fazla mesai, hafta tatili, genel tatil alacakları",
+        "İş kazası ve meslek hastalığı tazminatı",
+        "SGK uyuşmazlıkları, hizmet tespit davaları",
+        "Mobbing davaları",
+        "Zorunlu arabuluculuk süreçleri",
+        "İşveren tarafı uyum ve risk danışmanlığı"
+      ]
+    }
+  ]
+}

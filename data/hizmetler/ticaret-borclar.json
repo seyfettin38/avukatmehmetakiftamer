@@ -1,0 +1,102 @@
+{
+  "slug": "ticaret-borclar",
+  "sira": "06",
+  "baslik": "Ticaret & Borçlar Hukuku",
+  "ikon": "package",
+  "seo_baslik": "Kayseri Ticaret Avukatı | Av. Mehmet Akif Tamer",
+  "seo_aciklama": "Kayseri'de ticaret ve borçlar hukuku: şirketler, ticari sözleşmeler, alacak davaları, haksız rekabet.",
+  "kisa_aciklama": "Şirket kuruluşundan ticari sözleşmelere; alacak davalarından haksız rekabete kadar geniş kapsam.",
+  "alt_basliklar": [
+    "Ticari sözleşme hazırlama",
+    "Alacak ve tazminat davaları",
+    "Şirketler hukuku",
+    "Tüketici hukuku"
+  ],
+  "giris": "Şirket kuruluşundan ticari sözleşmelere; alacak davalarından haksız rekabete, tüketici uyuşmazlıklarından şirketler hukukuna kadar geniş kapsamda danışmanlık.",
+  "icerik": [
+    {
+      "tip": "p",
+      "metin": "Ticaret hayatı sürekli değişen, hızlı kararlar gerektiren ve <strong>her sözleşmenin uzun vadeli sonuçlar doğurduğu</strong> bir alandır. Tek bir cümle eksik veya yanlış kaleme alınmış bir sözleşme; yıllar sonra büyük maddi kayıplara yol açabilir."
+    },
+    {
+      "tip": "h2",
+      "metin": "Şirketler Hukuku"
+    },
+    {
+      "tip": "list",
+      "ogeler": [
+        "Limited ve anonim şirket kuruluşu",
+        "Ana sözleşme hazırlama ve değişiklikleri",
+        "Hisse devir sözleşmeleri",
+        "Sermaye artırımı ve azaltımı",
+        "Genel kurul ve yönetim kurulu kararları",
+        "Şirket birleşme, bölünme, tür değişikliği",
+        "Şirket tasfiyesi",
+        "Ortaklar arası anlaşmazlıklar"
+      ]
+    },
+    {
+      "tip": "h2",
+      "metin": "Ticari Sözleşmeler"
+    },
+    {
+      "tip": "list",
+      "ogeler": [
+        "Satım, bayilik, distribütörlük, franchise sözleşmeleri",
+        "Hizmet ve eser sözleşmeleri",
+        "Gizlilik (NDA) sözleşmeleri",
+        "Kefalet ve garanti sözleşmeleri",
+        "İmtiyaz ve lisans sözleşmeleri",
+        "Tedarik ve toptan satış sözleşmeleri"
+      ]
+    },
+    {
+      "tip": "callout",
+      "metin": "Bir sözleşme hazırlanırken ödenen avukatlık ücreti; ileride o sözleşmeden çıkacak bir dava için ödenecek miktarın çok daha az bir bölümüdür."
+    },
+    {
+      "tip": "h2",
+      "metin": "Alacak ve Tazminat"
+    },
+    {
+      "tip": "list",
+      "ogeler": [
+        "Sözleşmeye aykırılıktan doğan tazminat davaları",
+        "Maddi ve manevi tazminat davaları",
+        "Cari hesap ve fatura alacakları",
+        "İcra takibi sonrası itirazın iptali davaları",
+        "Menfi tespit davaları"
+      ]
+    },
+    {
+      "tip": "h2",
+      "metin": "Tüketici Hukuku"
+    },
+    {
+      "tip": "p",
+      "metin": "Tüketicilerin satın aldığı mal ve hizmetten kaynaklanan uyuşmazlıkları, 6502 sayılı Tüketicinin Korunması Hakkında Kanun çerçevesinde çözüme kavuşturulur."
+    },
+    {
+      "tip": "info",
+      "baslik": "Önleyici Hukuk Daha Ucuzdur",
+      "metin": "Bir sözleşme imzalanmadan önce avukatına danışan ticari işletme, gelecekteki olası bir davanın maliyetinin çok küçük bir kısmıyla riski yönetmiş olur."
+    },
+    {
+      "tip": "h2",
+      "metin": "Hizmet Kapsamımız"
+    },
+    {
+      "tip": "list",
+      "ogeler": [
+        "Şirket kuruluşu ve ana sözleşme hazırlama",
+        "Hisse devir, birleşme, bölünme süreçleri",
+        "Ticari sözleşmelerin hazırlanması",
+        "Alacak takibi ve dava süreçleri",
+        "Maddi ve manevi tazminat davaları",
+        "Haksız rekabet davaları",
+        "Tüketici hakem heyeti başvuruları",
+        "Marka ve fikri mülkiyet uyuşmazlıkları"
+      ]
+    }
+  ]
+}

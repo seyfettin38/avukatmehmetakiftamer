@@ -1,0 +1,69 @@
+{
+  "slug": "icra-takibi",
+  "baslik": "İcra Takibi: Alacaklının Bilmesi Gereken Adımlar",
+  "kategori": "İcra Hukuku",
+  "ikon": "grid",
+  "tarih": "2026-04-15",
+  "tarih_goster": "Güncel — 2026",
+  "ozet": "İlamsız ve ilamlı icra takibi süreçleri, borca itirazın hukuki sonuçları, haciz işlemleri ve borçlunun mal beyanında bulunma yükümlülüğü.",
+  "seo_aciklama": "İcra takibinin nasıl başlatılacağı, ödeme emrine itiraz, haciz aşaması ve borçlunun mal beyanı yükümlülüğüne dair pratik bilgiler.",
+  "icerik": [
+    {
+      "tip": "p",
+      "metin": "Bir alacağın tahsili için en sık başvurulan yol icra takibidir. Doğru başlatılan bir takip, alacağın hızla tahsiline; yanlış başlatılan bir takip ise yıllarca süren bir mücadeleye yol açabilir."
+    },
+    {
+      "tip": "h2",
+      "metin": "İcra Takibi Türleri"
+    },
+    {
+      "tip": "h3",
+      "metin": "İlamsız İcra Takibi"
+    },
+    {
+      "tip": "p",
+      "metin": "En yaygın takip türüdür. Bir mahkeme kararına gerek olmaksızın, alacaklı doğrudan icra dairesine başvurarak takibe geçebilir. Borçlu, ödeme emrini tebellüğ ettikten sonra <strong>7 gün içinde</strong> itiraz edebilir."
+    },
+    {
+      "tip": "h3",
+      "metin": "İlamlı İcra Takibi"
+    },
+    {
+      "tip": "p",
+      "metin": "Mahkeme kararı, arabuluculuk anlaşma belgesi veya senet niteliğindeki diğer belgelere dayalı takip."
+    },
+    {
+      "tip": "h2",
+      "metin": "İcra Takibinin Aşamaları"
+    },
+    {
+      "tip": "list",
+      "ogeler": [
+        "Takip talebinin doldurulup icra dairesine sunulması",
+        "Ödeme emrinin borçluya tebliğ edilmesi",
+        "Borçlunun 7 günlük süre içinde ödeme veya itiraz hakkı",
+        "İtiraz edilmediği takdirde takibin kesinleşmesi",
+        "Borçlunun mal beyanında bulunma yükümlülüğü",
+        "Mal varlığına haciz uygulanması",
+        "Haciz konan malların satışı ve paraya çevrilmesi"
+      ]
+    },
+    {
+      "tip": "callout",
+      "metin": "Borçlu icra takibinin kesinleşmesinden itibaren 7 gün içinde mal beyanında bulunmak zorundadır. Bu yükümlülüğe uymama, hapis cezasını gerektiren bir suç teşkil eder."
+    },
+    {
+      "tip": "h2",
+      "metin": "İhtiyati Haciz"
+    },
+    {
+      "tip": "p",
+      "metin": "Alacaklı, borçlunun mal kaçırma şüphesi varsa veya alacağın tahsili tehlikedeyse, dava açmadan önce mahkemeden <strong>ihtiyati haciz kararı</strong> isteyebilir."
+    },
+    {
+      "tip": "info",
+      "baslik": "Zaman Önemlidir",
+      "metin": "Alacak tahsilinde zamana karşı yarış vardır. Borçlu mal kaçırmadan, gerekirse ihtiyati haciz kararıyla takibin sağlam başlatılması müvekkilin lehine büyük fark yaratır."
+    }
+  ]
+}

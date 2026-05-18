@@ -1,0 +1,295 @@
+backend:
+  name: github
+  repo: KULLANICI_ADIN/avukatmehmetakiftamer
+  branch: main
+
+media_folder: "assets/uploads"
+public_folder: "/assets/uploads"
+
+site_url: https://avukatmehmetakiftamer.com.tr
+display_url: https://avukatmehmetakiftamer.com.tr
+logo_url: https://avukatmehmetakiftamer.com.tr/assets/akif.webp
+
+locale: 'tr'
+
+collections:
+
+  # === GENEL AYARLAR ===
+  - name: ayarlar
+    label: "⚙️ Genel Ayarlar"
+    description: "İletişim, hakkımda ve anasayfa içerikleri"
+    editor:
+      preview: false
+    files:
+      - name: iletisim
+        label: "📞 İletişim Bilgileri"
+        file: "data/ayarlar/iletisim.json"
+        fields:
+          - {label: "Avukat Adı (tam, Av. ile)", name: "avukat_adi", widget: "string"}
+          - {label: "Avukat Adı (kısa, Av. olmadan)", name: "avukat_kisa", widget: "string"}
+          - {label: "Ofis Adı", name: "ofis_adi", widget: "string"}
+          - {label: "Logo Harfi (Tek karakter)", name: "logo_harf", widget: "string", pattern: ['^[A-Z]$', 'Tek büyük harf girin']}
+          - {label: "Şehir", name: "sehir", widget: "string"}
+          - {label: "Baro", name: "baro", widget: "string"}
+          - {label: "Domain (Otomatik dolu)", name: "domain", widget: "string"}
+          - {label: "Telefon (Görüntülenecek)", name: "telefon_goster", widget: "string"}
+          - {label: "Telefon (Link için, +905...)", name: "telefon_link", widget: "string"}
+          - {label: "WhatsApp Numarası (90 ile başla)", name: "whatsapp", widget: "string"}
+          - {label: "E-Posta", name: "email", widget: "string"}
+          - {label: "Tam Adres (tek satır)", name: "adres_tek", widget: "string"}
+          - {label: "Adres - Satır 1", name: "adres_1", widget: "string"}
+          - {label: "Adres - Satır 2", name: "adres_2", widget: "string"}
+          - {label: "Adres - Satır 3", name: "adres_3", widget: "string"}
+          - {label: "Adres - Satır 4", name: "adres_4", widget: "string"}
+          - {label: "Çalışma Saatleri (Üst Bar)", name: "calisma_saatleri", widget: "string"}
+          - {label: "Çalışma Detayı", name: "calisma_gunleri_detay", widget: "string"}
+          - {label: "Google Haritalar Linki", name: "harita_url", widget: "string"}
+          - {label: "Google Haritalar Embed URL", name: "harita_embed", widget: "string"}
+
+      - name: hakkimda
+        label: "👤 Hakkımda Bilgileri"
+        file: "data/ayarlar/hakkimda.json"
+        fields:
+          - {label: "Profil Fotoğrafı", name: "foto", widget: "image", required: false}
+          - {label: "Eğitim Bilgisi", name: "egitim", widget: "string"}
+          - {label: "Mezuniyet Yılı", name: "mezuniyet_yili", widget: "string"}
+          - {label: "Üniversite", name: "universite", widget: "string"}
+          - {label: "Fakülte", name: "fakulte", widget: "string"}
+          - {label: "Pozisyon", name: "pozisyon", widget: "string"}
+          - {label: "Anasayfa Alıntısı", name: "alinti", widget: "text"}
+          - {label: "Hakkımda Sayfası Kısa Tanıtım", name: "kisa_tanitim", widget: "text"}
+          - label: "Biyografi Paragrafları"
+            name: "biyografi"
+            widget: "list"
+            field: {label: "Paragraf (HTML kabul eder)", name: "paragraf", widget: "text"}
+          - label: "Özellikler (Hakkımda 4 Kutu)"
+            name: "ozellikler"
+            widget: "list"
+            fields:
+              - {label: "Başlık", name: "baslik", widget: "string"}
+              - {label: "Açıklama", name: "aciklama", widget: "string"}
+              - {label: "İkon", name: "ikon", widget: "select", options: ["shield-check", "clock", "doc", "activity", "scale", "users"]}
+          - label: "Çalışma Prensipleri"
+            name: "prensipler"
+            widget: "list"
+            fields:
+              - {label: "Numara", name: "numara", widget: "string"}
+              - {label: "Başlık", name: "baslik", widget: "string"}
+              - {label: "Açıklama", name: "aciklama", widget: "text"}
+
+      - name: anasayfa
+        label: "🏠 Anasayfa İçeriği"
+        file: "data/ayarlar/anasayfa.json"
+        fields:
+          - {label: "Hero Üst Etiket", name: "hero_eyebrow", widget: "string"}
+          - {label: "Hero Başlığı (HTML kabul eder)", name: "hero_baslik", widget: "string"}
+          - {label: "Hero Açıklaması", name: "hero_aciklama", widget: "text"}
+          - {label: "Hero Buton 1 Yazısı", name: "hero_cta_1", widget: "string"}
+          - {label: "Hero Buton 2 Yazısı", name: "hero_cta_2", widget: "string"}
+          - label: "Hero İstatistikleri (3 Adet)"
+            name: "istatistikler"
+            widget: "list"
+            max: 3
+            min: 3
+            fields:
+              - {label: "Rakam", name: "rakam", widget: "string"}
+              - {label: "Ek Karakter (+, %, ·)", name: "ek", widget: "string"}
+              - {label: "Etiket", name: "etiket", widget: "string"}
+          - {label: "Hizmetler Başlığı", name: "hizmetler_baslik", widget: "string"}
+          - {label: "Hizmetler Açıklaması", name: "hizmetler_aciklama", widget: "text"}
+
+  # === HİZMETLER ===
+  - name: hizmetler
+    label: "⚖️ Hizmetler"
+    description: "Hukuki hizmet alanları. Yeni hizmet ekleyebilirsiniz."
+    folder: "data/hizmetler"
+    create: true
+    delete: true
+    slug: "{{slug}}"
+    extension: "json"
+    format: "json"
+    identifier_field: "baslik"
+    fields:
+      - {label: "Sıra (01, 02, ...)", name: "sira", widget: "string"}
+      - {label: "URL Adresi (slug)", name: "slug", widget: "string", hint: "Sadece küçük harf ve tire. Ör: yeni-hukuk-alani"}
+      - {label: "Hizmet Başlığı", name: "baslik", widget: "string"}
+      - {label: "İkon", name: "ikon", widget: "select", options: ["users", "shield", "briefcase", "grid", "home", "package", "scale", "doc"]}
+      - {label: "SEO Başlığı (Google için)", name: "seo_baslik", widget: "string", required: false}
+      - {label: "SEO Açıklaması (Google için)", name: "seo_aciklama", widget: "text", required: false}
+      - {label: "Kısa Açıklama (Kart Metni)", name: "kisa_aciklama", widget: "text"}
+      - label: "Alt Başlıklar (Karttaki Maddeler)"
+        name: "alt_basliklar"
+        widget: "list"
+        field: {label: "Madde", name: "madde", widget: "string"}
+      - {label: "Detay Sayfası Giriş", name: "giris", widget: "text"}
+      - label: "İçerik Blokları (Detay Sayfası)"
+        name: "icerik"
+        widget: "list"
+        types:
+          - label: "Paragraf"
+            name: "p"
+            widget: "object"
+            fields:
+              - {label: "Tip", name: "tip", widget: "hidden", default: "p"}
+              - {label: "Metin (HTML kabul eder)", name: "metin", widget: "text"}
+          - label: "Büyük Başlık (H2)"
+            name: "h2"
+            widget: "object"
+            fields:
+              - {label: "Tip", name: "tip", widget: "hidden", default: "h2"}
+              - {label: "Başlık", name: "metin", widget: "string"}
+          - label: "Alt Başlık (H3)"
+            name: "h3"
+            widget: "object"
+            fields:
+              - {label: "Tip", name: "tip", widget: "hidden", default: "h3"}
+              - {label: "Başlık", name: "metin", widget: "string"}
+          - label: "Madde Listesi"
+            name: "list"
+            widget: "object"
+            fields:
+              - {label: "Tip", name: "tip", widget: "hidden", default: "list"}
+              - label: "Maddeler"
+                name: "ogeler"
+                widget: "list"
+                field: {label: "Madde", name: "oge", widget: "string"}
+          - label: "Önemli Not (Altın Çizgi)"
+            name: "callout"
+            widget: "object"
+            fields:
+              - {label: "Tip", name: "tip", widget: "hidden", default: "callout"}
+              - {label: "Metin", name: "metin", widget: "text"}
+          - label: "Bilgi Kutusu (Koyu Mavi)"
+            name: "info"
+            widget: "object"
+            fields:
+              - {label: "Tip", name: "tip", widget: "hidden", default: "info"}
+              - {label: "Başlık", name: "baslik", widget: "string"}
+              - {label: "Metin", name: "metin", widget: "text"}
+
+  # === BLOG ===
+  - name: blog
+    label: "📝 Blog Yazıları"
+    description: "Hukuki rehber yazılar. Yeni yazı ekleyebilirsiniz."
+    folder: "data/blog"
+    create: true
+    delete: true
+    slug: "{{slug}}"
+    extension: "json"
+    format: "json"
+    identifier_field: "baslik"
+    fields:
+      - {label: "URL Adresi (slug)", name: "slug", widget: "string"}
+      - {label: "Yazı Başlığı", name: "baslik", widget: "string"}
+      - {label: "Kategori", name: "kategori", widget: "select", options: ["Aile Hukuku", "Ceza Hukuku", "İş Hukuku", "İcra Hukuku", "Kira Hukuku", "Gayrimenkul Hukuku", "Ticaret Hukuku", "Miras Hukuku"]}
+      - {label: "İkon", name: "ikon", widget: "select", options: ["users", "shield", "briefcase", "grid", "home", "package", "doc"]}
+      - {label: "Tarih", name: "tarih", widget: "date"}
+      - {label: "Tarih Görünümü (ör: Güncel — 2026)", name: "tarih_goster", widget: "string"}
+      - {label: "Kısa Özet (Kart Metni)", name: "ozet", widget: "text"}
+      - {label: "SEO Açıklaması", name: "seo_aciklama", widget: "text", required: false}
+      - label: "Yazı İçeriği"
+        name: "icerik"
+        widget: "list"
+        types:
+          - label: "Paragraf"
+            name: "p"
+            widget: "object"
+            fields:
+              - {label: "Tip", name: "tip", widget: "hidden", default: "p"}
+              - {label: "Metin (HTML kabul eder)", name: "metin", widget: "text"}
+          - label: "Büyük Başlık (H2)"
+            name: "h2"
+            widget: "object"
+            fields:
+              - {label: "Tip", name: "tip", widget: "hidden", default: "h2"}
+              - {label: "Başlık", name: "metin", widget: "string"}
+          - label: "Alt Başlık (H3)"
+            name: "h3"
+            widget: "object"
+            fields:
+              - {label: "Tip", name: "tip", widget: "hidden", default: "h3"}
+              - {label: "Başlık", name: "metin", widget: "string"}
+          - label: "Madde Listesi"
+            name: "list"
+            widget: "object"
+            fields:
+              - {label: "Tip", name: "tip", widget: "hidden", default: "list"}
+              - label: "Maddeler"
+                name: "ogeler"
+                widget: "list"
+                field: {label: "Madde", name: "oge", widget: "string"}
+          - label: "Önemli Not"
+            name: "callout"
+            widget: "object"
+            fields:
+              - {label: "Tip", name: "tip", widget: "hidden", default: "callout"}
+              - {label: "Metin", name: "metin", widget: "text"}
+          - label: "Bilgi Kutusu"
+            name: "info"
+            widget: "object"
+            fields:
+              - {label: "Tip", name: "tip", widget: "hidden", default: "info"}
+              - {label: "Başlık", name: "baslik", widget: "string"}
+              - {label: "Metin", name: "metin", widget: "text"}
+
+  # === MÜVEKKİL YORUMLARI ===
+  - name: yorumlar
+    label: "💬 Müvekkil Yorumları"
+    description: "Anasayfa yorumları."
+    editor:
+      preview: false
+    files:
+      - name: yorumlar
+        label: "Yorumlar Listesi"
+        file: "data/yorumlar.json"
+        fields:
+          - label: "Yorumlar"
+            name: "liste"
+            widget: "list"
+            fields:
+              - {label: "Yorum Metni", name: "metin", widget: "text"}
+              - {label: "Avatar (2 Harf)", name: "avatar", widget: "string"}
+              - {label: "İsim", name: "isim", widget: "string"}
+              - {label: "Konu / Bölge", name: "konu", widget: "string"}
+              - {label: "Yıldız (1-5)", name: "yildiz", widget: "number", default: 5, min: 1, max: 5}
+
+  # === SSS ===
+  - name: sss
+    label: "❓ Sıkça Sorulanlar"
+    description: "İletişim sayfasındaki SSS bölümü."
+    editor:
+      preview: false
+    files:
+      - name: sss
+        label: "SSS Listesi"
+        file: "data/sss.json"
+        fields:
+          - label: "Sorular"
+            name: "liste"
+            widget: "list"
+            fields:
+              - {label: "Soru", name: "soru", widget: "string"}
+              - {label: "Cevap (HTML kabul eder)", name: "cevap", widget: "text"}
+
+  # === ÇALIŞMA SÜRECİ ===
+  - name: surec
+    label: "🔄 Çalışma Süreci"
+    description: "Anasayfadaki 4 adımlı süreç."
+    editor:
+      preview: false
+    files:
+      - name: surec
+        label: "Süreç Adımları"
+        file: "data/surec.json"
+        fields:
+          - {label: "Bölüm Başlığı (HTML)", name: "baslik", widget: "string"}
+          - {label: "Bölüm Açıklaması", name: "aciklama", widget: "text"}
+          - label: "Süreç Adımları (4 Adet)"
+            name: "liste"
+            widget: "list"
+            max: 4
+            min: 4
+            fields:
+              - {label: "Numara", name: "numara", widget: "string"}
+              - {label: "Başlık", name: "baslik", widget: "string"}
+              - {label: "Açıklama", name: "aciklama", widget: "text"}

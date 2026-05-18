@@ -1,0 +1,10 @@
+{
+  "baslik": "Davanız nasıl <span class=\"italic\">ilerler?</span>",
+  "aciklama": "İlk görüşmeden karara kadar her aşamada şeffaflık ve düzenli bilgilendirme esas alınır. Müvekkilimizi sürecin tamamına ortak ederiz.",
+  "liste": [
+    {"numara": "01", "baslik": "İlk Değerlendirme", "aciklama": "Bürodaki ya da çevrimiçi ilk görüşmede dosyanın hukuki çerçevesi belirlenir; öncelikler ve riskler birlikte değerlendirilir."},
+    {"numara": "02", "baslik": "Hukuki Strateji", "aciklama": "Mevzuat, Yargıtay içtihatları ve dosyanın özel koşullarına göre size özel bir yol haritası ve dilekçe planı hazırlanır."},
+    {"numara": "03", "baslik": "Süreç Takibi", "aciklama": "Dilekçeler sunulur, duruşmalar takip edilir; her gelişme UYAP üzerinden anlık olarak izlenir ve size raporlanır."},
+    {"numara": "04", "baslik": "Sonuç & İnfaz", "aciklama": "Kararın kesinleşmesi ve infazı sonrasında da gerekirse istinaf/temyiz ve takip işlemleri büromuzca yürütülür."}
+  ]
+}

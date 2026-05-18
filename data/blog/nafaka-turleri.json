@@ -1,0 +1,83 @@
+{
+  "slug": "nafaka-turleri",
+  "baslik": "Nafaka Türleri ve Hesaplanması",
+  "kategori": "Aile Hukuku",
+  "ikon": "users",
+  "tarih": "2026-03-20",
+  "tarih_goster": "Güncel — 2026",
+  "ozet": "Tedbir nafakası, iştirak nafakası ve yoksulluk nafakası arasındaki farklar, hesaplama kriterleri ve nafaka artırım davaları.",
+  "seo_aciklama": "Boşanmada nafaka türleri, hesaplama kriterleri ve nafaka artırım davaları hakkında detaylı rehber.",
+  "icerik": [
+    {
+      "tip": "p",
+      "metin": "Boşanma sürecinde en çok merak edilen konulardan biri nafakadır. Türk hukukunda farklı şart ve sürelere tabi <strong>üç temel nafaka türü</strong> bulunur."
+    },
+    {
+      "tip": "h2",
+      "metin": "1. Tedbir Nafakası"
+    },
+    {
+      "tip": "p",
+      "metin": "Boşanma davası açıldığı andan kararın kesinleşmesine kadar, dava süresince hükmedilen geçici nafakadır. Tedbir nafakası kusur araştırması yapılmadan, sadece <strong>ihtiyaç ve mali durum</strong> esas alınarak belirlenir."
+    },
+    {
+      "tip": "h2",
+      "metin": "2. İştirak Nafakası"
+    },
+    {
+      "tip": "p",
+      "metin": "Boşanma sonrası velayet kendisine verilmeyen eşin, müşterek çocukların eğitim, sağlık ve genel bakım giderlerine katkı sağlaması için ödediği nafakadır."
+    },
+    {
+      "tip": "p",
+      "metin": "İştirak nafakası, çocuk reşit olana kadar (18 yaş) devam eder. Çocuk eğitime devam ediyorsa, eğitimi sürdüğü sürece de ödenebilir."
+    },
+    {
+      "tip": "h2",
+      "metin": "3. Yoksulluk Nafakası"
+    },
+    {
+      "tip": "list",
+      "ogeler": [
+        "Boşanma sonucu yoksulluğa düşmek",
+        "Boşanmada daha fazla kusurlu olmamak",
+        "Talep edilmesi (mahkeme resen hükmetmez)"
+      ]
+    },
+    {
+      "tip": "p",
+      "metin": "Yoksulluk nafakası <strong>süresizdir</strong>; ancak alacaklı eşin yeniden evlenmesi, yoksulluk halinin sona ermesi durumunda kesilir."
+    },
+    {
+      "tip": "callout",
+      "metin": "Yoksulluk nafakası 'eşin geçimini idare edemeyecek duruma düşmesi' halinde verilir."
+    },
+    {
+      "tip": "h2",
+      "metin": "Hesaplama Kriterleri"
+    },
+    {
+      "tip": "list",
+      "ogeler": [
+        "Tarafların gelir ve mal varlığı",
+        "Tarafların yaşam standartları",
+        "Müşterek çocukların yaş ve eğitim ihtiyaçları",
+        "Sağlık durumu",
+        "Yerleşim yerinin ekonomik koşulları"
+      ]
+    },
+    {
+      "tip": "h2",
+      "metin": "Nafakanın Ödenmemesi"
+    },
+    {
+      "tip": "p",
+      "metin": "Mahkeme kararıyla hükmedilen nafakanın ödenmemesi, icra takibi konusu olduğu gibi <strong>nafaka borcunu ödememe suçunu</strong> oluşturur (İİK m. 344). 3 aya kadar tazyik hapsi verilebilir."
+    },
+    {
+      "tip": "info",
+      "baslik": "Talep Olmadan Nafaka Verilmez",
+      "metin": "Yoksulluk nafakası hariç, hakim resen nafakaya hükmedebilir. Ancak yoksulluk nafakası ile diğer maddi taleplerin dava dilekçesinde açıkça istenmesi gerekir."
+    }
+  ]
+}

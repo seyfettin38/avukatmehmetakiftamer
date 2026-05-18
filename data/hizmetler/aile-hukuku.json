@@ -1,0 +1,131 @@
+{
+  "slug": "aile-hukuku",
+  "sira": "01",
+  "baslik": "Aile & Boşanma Hukuku",
+  "ikon": "users",
+  "seo_baslik": "Kayseri Aile & Boşanma Avukatı | Av. Mehmet Akif Tamer",
+  "seo_aciklama": "Kayseri'de aile ve boşanma hukuku alanında profesyonel hizmet: anlaşmalı/çekişmeli boşanma, nafaka, velayet, mal paylaşımı. AS Hukuk Ofisi.",
+  "kisa_aciklama": "Anlaşmalı ve çekişmeli boşanma süreçleri, nafaka, velayet, mal paylaşımı ve aile içi hukuki uyuşmazlıklar.",
+  "alt_basliklar": [
+    "Anlaşmalı / çekişmeli boşanma",
+    "Velayet ve kişisel ilişki tesisi",
+    "Tedbir, iştirak, yoksulluk nafakası",
+    "Mal rejimi tasfiyesi"
+  ],
+  "giris": "Anlaşmalı ve çekişmeli boşanma süreçleri, nafaka, velayet, mal paylaşımı ve aile içi her türlü hukuki uyuşmazlıkta titiz ve çözüm odaklı bir yaklaşımla yanınızdayız.",
+  "icerik": [
+    {
+      "tip": "p",
+      "metin": "Aile hukuku, kişinin en mahrem ve hassas alanlarına dokunan bir hukuk dalıdır. Boşanma kararından nafaka hesabına, velayetten mal paylaşımına kadar atılacak her adım hem hukuki hem de duygusal sonuçlar doğurur. Bu nedenle bu alanda profesyonel destek almak; yalnızca dava kazanmak için değil, <strong>hak kayıplarını önlemek ve süreci sağlıklı yönetebilmek</strong> için kritik öneme sahiptir."
+    },
+    {
+      "tip": "p",
+      "metin": "AS Hukuk Ofisi olarak Kayseri Aile Mahkemelerinde her aşamada müvekkillerimize hukuki danışmanlık ve dava takibi hizmeti sunmaktayız. Çekişmeli süreçlerde dahi taraflar arası iletişimi koruyarak, mümkün olduğunda çocukların ve aile bireylerinin daha az zarar göreceği çözümleri tercih ederiz."
+    },
+    {
+      "tip": "h2",
+      "metin": "Boşanma Davaları"
+    },
+    {
+      "tip": "p",
+      "metin": "Türk Medeni Kanunu uyarınca boşanma davaları temel olarak ikiye ayrılır: anlaşmalı ve çekişmeli boşanma."
+    },
+    {
+      "tip": "h3",
+      "metin": "Anlaşmalı Boşanma"
+    },
+    {
+      "tip": "p",
+      "metin": "En az 1 yıl evli kalmış eşler, boşanmanın mali sonuçları (nafaka, mal paylaşımı) ile çocuklarının velayeti konusunda tam mutabık iseler, ortak hazırlayacakları bir <strong>anlaşmalı boşanma protokolüyle</strong> dava açabilirler. Kayseri Aile Mahkemelerinde anlaşmalı boşanma davaları, genellikle <strong>1–3 ay içinde tek celsede</strong> sonuçlanmaktadır."
+    },
+    {
+      "tip": "h3",
+      "metin": "Çekişmeli Boşanma"
+    },
+    {
+      "tip": "p",
+      "metin": "Taraflar boşanma konusunda veya boşanmanın sonuçlarında anlaşamadıklarında çekişmeli boşanma davası açılır. Çekişmeli süreçler delil toplama, tanık dinleme ve bilirkişi süreçleri nedeniyle <strong>1 ila 3 yıl arasında</strong> sürebilir."
+    },
+    {
+      "tip": "list",
+      "ogeler": [
+        "Evlilik birliğinin temelinden sarsılması (TMK m.166)",
+        "Zina (TMK m.161)",
+        "Hayata kast, pek kötü veya onur kırıcı davranış (TMK m.162)",
+        "Suç işleme ve haysiyetsiz hayat sürme (TMK m.163)",
+        "Terk (TMK m.164)",
+        "Akıl hastalığı (TMK m.165)"
+      ]
+    },
+    {
+      "tip": "callout",
+      "metin": "Boşanma davası açmadan önce mutlaka bir avukat ile görüşmek; ileride geri dönüşü olmayan hak kayıplarının önüne geçebilir."
+    },
+    {
+      "tip": "h2",
+      "metin": "Nafaka Türleri"
+    },
+    {
+      "tip": "h3",
+      "metin": "Tedbir Nafakası"
+    },
+    {
+      "tip": "p",
+      "metin": "Boşanma davası açıldığı andan kararın kesinleşmesine kadar, <strong>dava süresince</strong> hükmedilen geçici nafakadır."
+    },
+    {
+      "tip": "h3",
+      "metin": "İştirak Nafakası"
+    },
+    {
+      "tip": "p",
+      "metin": "Boşanma sonrası velayeti almayan eşin, müşterek çocukların eğitim, sağlık ve genel bakım giderlerine katkı sağlaması amacıyla ödediği nafakadır."
+    },
+    {
+      "tip": "h3",
+      "metin": "Yoksulluk Nafakası"
+    },
+    {
+      "tip": "p",
+      "metin": "Boşanma yüzünden yoksulluğa düşecek olan, boşanmada daha fazla kusurlu olmayan eş lehine hükmedilir."
+    },
+    {
+      "tip": "h2",
+      "metin": "Velayet"
+    },
+    {
+      "tip": "p",
+      "metin": "Velayet davalarında temel ölçüt, <strong>çocuğun üstün yararıdır</strong>. Hakim bu değerlendirmeyi yaparken tarafların mali ve sosyal durumunu, çocukla olan ilişkilerini, çocuğun yaşını ve idrak gücünü dikkate alır."
+    },
+    {
+      "tip": "h2",
+      "metin": "Mal Paylaşımı"
+    },
+    {
+      "tip": "p",
+      "metin": "Türkiye'de 1 Ocak 2002 tarihinden sonra yapılan evliliklerde yasal mal rejimi <strong>edinilmiş mallara katılma rejimidir</strong>. Evlilik birliği içinde kazanılan mal varlıkları, kural olarak boşanma halinde eşler arasında eşit olarak paylaşılır."
+    },
+    {
+      "tip": "info",
+      "baslik": "Hızlı Hareket Önemlidir",
+      "metin": "Aile hukukundaki birçok davada zamanaşımı süreleri kısadır. Özellikle zina ve kötü muamele sebepleriyle açılacak davalarda süreler hak düşürücüdür."
+    },
+    {
+      "tip": "h2",
+      "metin": "Hizmet Kapsamımız"
+    },
+    {
+      "tip": "list",
+      "ogeler": [
+        "Anlaşmalı ve çekişmeli boşanma davaları",
+        "Boşanma protokolü hazırlama ve inceleme",
+        "Tedbir, iştirak ve yoksulluk nafakası talepleri",
+        "Velayet, velayetin değiştirilmesi davaları",
+        "Mal paylaşımı, katılma alacağı ve değer artış payı",
+        "6284 sayılı Kanun kapsamında koruma kararı talepleri",
+        "Soybağı, babalık, evlat edinme davaları",
+        "Tanıma-tenfiz (yurt dışı boşanma kararları)"
+      ]
+    }
+  ]
+}

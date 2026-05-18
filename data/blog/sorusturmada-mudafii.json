@@ -1,0 +1,59 @@
+{
+  "slug": "sorusturmada-mudafii",
+  "baslik": "Soruşturma Aşamasında Avukat Bulundurmanın Önemi",
+  "kategori": "Ceza Hukuku",
+  "ikon": "shield",
+  "tarih": "2026-04-02",
+  "tarih_goster": "Güncel — 2026",
+  "ozet": "İfade alma anından itibaren neden bir avukatla birlikte hareket etmek gerekir? Tutukluluk itirazı, ifade hakları ve adli kontrole dair temel bilgiler.",
+  "seo_aciklama": "Ceza soruşturmasında müdafii bulundurma hakkı, ifade verme süreci ve tutukluluk itirazına dair detaylı rehber.",
+  "icerik": [
+    {
+      "tip": "p",
+      "metin": "Ceza yargılamasında çoğu kişi, asıl mücadelenin mahkemede başladığını sanır. Oysa süreç çok daha önce; <strong>karakolda alınan ilk ifadeyle</strong> başlar."
+    },
+    {
+      "tip": "h2",
+      "metin": "İfade Vermeye Çağrıldığınızda"
+    },
+    {
+      "tip": "p",
+      "metin": "Şüpheli olarak ifade vermeye çağrıldığınızda <strong>susma hakkınız vardır</strong>. Bu hak, hiçbir şekilde sizin aleyhinize kullanılamaz. Aynı zamanda <strong>bir avukatla birlikte ifade verme hakkınız</strong> Anayasal güvence altındadır."
+    },
+    {
+      "tip": "list",
+      "ogeler": [
+        "Suçlamanın ne olduğunu öğrenme hakkı",
+        "Susma hakkı",
+        "Müdafii yardımından yararlanma hakkı",
+        "Yakınlarınıza haber verme hakkı",
+        "Aleyhinize olan delilleri öğrenme ve karşı delil sunma hakkı"
+      ]
+    },
+    {
+      "tip": "callout",
+      "metin": "İfade verirken yapılan tek bir hatalı beyan, ileride yıllarca süren bir yargılamanın temelini oluşturabilir."
+    },
+    {
+      "tip": "h2",
+      "metin": "Tutuklama ve Tutukluluk İtirazı"
+    },
+    {
+      "tip": "p",
+      "metin": "Tutuklama, yargılama henüz sonuçlanmadan kişinin özgürlüğünden yoksun bırakılmasıdır. Bu nedenle <strong>son çare olarak başvurulması gereken bir tedbirdir</strong>. Tutukluluk kararına karşı 7 gün içinde itiraz edilebilir."
+    },
+    {
+      "tip": "h2",
+      "metin": "Adli Kontrol"
+    },
+    {
+      "tip": "p",
+      "metin": "Tutuklamanın alternatifi olarak adli kontrol kararı verilebilir."
+    },
+    {
+      "tip": "info",
+      "baslik": "Erken Müdahale Belirleyici",
+      "metin": "Doğru kurulmuş bir savunma stratejisi, tutuklamadan beraate kadar her aşamada belirleyicidir."
+    }
+  ]
+}

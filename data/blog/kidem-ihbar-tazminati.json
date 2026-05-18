@@ -1,0 +1,73 @@
+{
+  "slug": "kidem-ihbar-tazminati",
+  "baslik": "Kıdem ve İhbar Tazminatı: Hangi Durumlarda Hak Kazanılır?",
+  "kategori": "İş Hukuku",
+  "ikon": "briefcase",
+  "tarih": "2026-05-10",
+  "tarih_goster": "Güncel — 2026",
+  "ozet": "İş sözleşmesinin feshi durumunda kıdem-ihbar tazminatına hak kazanma şartları, fazla mesai, yıllık izin alacakları ve arabuluculuk süreci hakkında bilinmesi gerekenler.",
+  "seo_aciklama": "Kıdem ve ihbar tazminatı hangi şartlarda doğar? Hesaplama yöntemleri, haklı fesih sebepleri ve arabuluculuk süreci.",
+  "icerik": [
+    {
+      "tip": "p",
+      "metin": "İş sözleşmesinin sona ermesi durumunda gündeme gelen en önemli alacaklardan ikisi <strong>kıdem tazminatı</strong> ve <strong>ihbar tazminatıdır</strong>."
+    },
+    {
+      "tip": "h2",
+      "metin": "Kıdem Tazminatı"
+    },
+    {
+      "tip": "p",
+      "metin": "Kıdem tazminatı, en az <strong>1 yıllık çalışması bulunan</strong> işçiye, iş sözleşmesinin belirli sebeplerle sona ermesi halinde ödenir."
+    },
+    {
+      "tip": "h3",
+      "metin": "Kıdem Tazminatına Hak Kazanılan Durumlar"
+    },
+    {
+      "tip": "list",
+      "ogeler": [
+        "İşveren tarafından haklı sebep olmaksızın fesih",
+        "İşçi tarafından İş Kanunu m. 24'teki haklı sebeplerle fesih",
+        "Emeklilik nedeniyle iş akdinin sona ermesi",
+        "Erkek işçinin askerlik nedeniyle ayrılması",
+        "Kadın işçinin evlilik tarihinden itibaren 1 yıl içinde ayrılması",
+        "İşçinin ölümü halinde mirasçılara ödenmesi"
+      ]
+    },
+    {
+      "tip": "callout",
+      "metin": "İstifa eden işçi kural olarak kıdem tazminatı alamaz. Ancak istifa, ücretin ödenmemesi veya mobbing gibi haklı sebeplere dayanıyorsa kıdem tazminatına hak kazanılır."
+    },
+    {
+      "tip": "h2",
+      "metin": "İhbar Tazminatı"
+    },
+    {
+      "tip": "h3",
+      "metin": "İhbar Süreleri (İş Kanunu m. 17)"
+    },
+    {
+      "tip": "list",
+      "ogeler": [
+        "6 aydan az çalışma: 2 hafta",
+        "6 ay - 1.5 yıl: 4 hafta",
+        "1.5 yıl - 3 yıl: 6 hafta",
+        "3 yıldan fazla: 8 hafta"
+      ]
+    },
+    {
+      "tip": "h2",
+      "metin": "Zorunlu Arabuluculuk"
+    },
+    {
+      "tip": "p",
+      "metin": "7036 sayılı kanun gereği, iş davalarında dava açılmadan önce <strong>arabulucuya başvuru zorunludur</strong>."
+    },
+    {
+      "tip": "info",
+      "baslik": "Belgeleri Saklayın",
+      "metin": "Bordro, maaş ödemelerinin banka dekontları, yıllık izin kayıtları ve fazla mesai çizelgeleri davanın temel delilleridir."
+    }
+  ]
+}

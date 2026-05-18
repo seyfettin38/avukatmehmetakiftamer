@@ -1,0 +1,105 @@
+{
+  "slug": "gayrimenkul-kira",
+  "sira": "05",
+  "baslik": "Gayrimenkul & Kira Hukuku",
+  "ikon": "home",
+  "seo_baslik": "Kayseri Gayrimenkul & Kira Avukatı | Av. Mehmet Akif Tamer",
+  "seo_aciklama": "Kayseri'de gayrimenkul ve kira hukuku: tapu iptali, tahliye, kira tespit, kat mülkiyeti, imar.",
+  "kisa_aciklama": "Tapu işlemleri, kira uyuşmazlıkları, tahliye davaları ve imar/kentsel dönüşüm süreçleri.",
+  "alt_basliklar": [
+    "Tapu iptali ve tescili",
+    "Tahliye ve kira tespit",
+    "Kat mülkiyeti uyuşmazlıkları",
+    "İmar ve ecrimisil"
+  ],
+  "giris": "Tapu, kira, tahliye, kat mülkiyeti ve imar uyuşmazlıklarında bireysel ve kurumsal müvekkillere kapsamlı hukuki danışmanlık ve dava takibi.",
+  "icerik": [
+    {
+      "tip": "p",
+      "metin": "Gayrimenkul hukuku, mali değer olarak en büyük yatırımların yapıldığı, dolayısıyla en yüksek riski barındıran hukuk alanlarından biridir. Tapuda bir kelime hatası, kira sözleşmesinde eksik bir madde veya tahliye prosedüründe atlanan bir adım yıllar süren davalara yol açabilir."
+    },
+    {
+      "tip": "h2",
+      "metin": "Kira Hukuku"
+    },
+    {
+      "tip": "h3",
+      "metin": "Tahliye Sebepleri"
+    },
+    {
+      "tip": "p",
+      "metin": "Türk Borçlar Kanunu, kiracıya geniş bir koruma sağlar. Ev sahibi, kiracıyı dilediği zaman ve dilediği sebeple çıkaramaz; <strong>yalnızca kanunda sayılı sebeplerle</strong> tahliye davası açabilir."
+    },
+    {
+      "tip": "list",
+      "ogeler": [
+        "İhtiyaç nedeniyle tahliye (kendisi, eşi, çocukları için)",
+        "Yeniden inşa ve esaslı onarım nedeniyle tahliye",
+        "Yeni malikin ihtiyaç sebebiyle tahliye",
+        "İki haklı ihtar nedeniyle tahliye",
+        "10 yıllık uzama süresi sonu (3 ay önceden bildirim ile)",
+        "Kira bedelinin ödenmemesi (icra takibi ile)",
+        "Tahliye taahhüdüne dayanan tahliye"
+      ]
+    },
+    {
+      "tip": "callout",
+      "metin": "İhtiyaç sebebiyle tahliye davası açan ev sahibi, mahkeme kararı sonrası 3 yıl boyunca taşınmazı haklı sebep olmaksızın bir başkasına kiraya veremez."
+    },
+    {
+      "tip": "h2",
+      "metin": "Tapu Hukuku"
+    },
+    {
+      "tip": "list",
+      "ogeler": [
+        "Yolsuz tescil nedeniyle tapu iptali",
+        "Muris muvazaası (mirastan mal kaçırma)",
+        "İnançlı işlemler",
+        "Vekalet görevinin kötüye kullanılması",
+        "Ehliyetsizlik veya irade fesadı",
+        "Sınır uyuşmazlıkları",
+        "Yola terk, kamulaştırma davaları"
+      ]
+    },
+    {
+      "tip": "h2",
+      "metin": "Kat Mülkiyeti Hukuku"
+    },
+    {
+      "tip": "p",
+      "metin": "Apartman ve site yaşamından kaynaklanan uyuşmazlıklar 634 sayılı Kat Mülkiyeti Kanunu çerçevesinde çözülür."
+    },
+    {
+      "tip": "h2",
+      "metin": "Kentsel Dönüşüm"
+    },
+    {
+      "tip": "p",
+      "metin": "6306 sayılı Kanun kapsamında yürütülen kentsel dönüşüm süreçlerinde malik haklarının korunması, müteahhitle yapılan kat karşılığı sözleşmelerin denetimi büromuzun hizmet kapsamındadır."
+    },
+    {
+      "tip": "info",
+      "baslik": "Tahliye Sebebi Sınırlı Sayıdadır",
+      "metin": "Türk Borçlar Kanunu'nun kiracıya sağladığı koruma sebebiyle ev sahibi, dilediği zaman kiracıyı çıkaramaz. Yalnızca kanunda sayılı sebeplere dayanarak ve usulüne uygun ihtarname/dava ile tahliye mümkündür."
+    },
+    {
+      "tip": "h2",
+      "metin": "Hizmet Kapsamımız"
+    },
+    {
+      "tip": "list",
+      "ogeler": [
+        "Kira sözleşmesi hazırlama ve inceleme",
+        "İhtiyaç, yeniden inşa, tahliye taahhüdü davaları",
+        "Kira tespit ve kira uyarlama davaları",
+        "İki haklı ihtar ve temerrüt nedeniyle tahliye",
+        "Tapu iptal ve tescil davaları",
+        "Muris muvazaası davaları",
+        "Ortaklığın giderilmesi (izale-i şuyu)",
+        "Kat mülkiyeti uyuşmazlıkları",
+        "Kentsel dönüşüm danışmanlığı"
+      ]
+    }
+  ]
+}
