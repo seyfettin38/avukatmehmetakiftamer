@@ -1,0 +1,1220 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Yönetim Paneli | AS Hukuk Ofisi</title>
+<meta name="robots" content="noindex,nofollow" />
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='10' fill='%230B1F3A'/><text x='50%25' y='54%25' text-anchor='middle' font-family='Georgia,serif' font-size='34' font-weight='700' fill='%23B8985A' dominant-baseline='middle'>M</text></svg>" />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: 'Manrope', sans-serif; background: #f5f7fa; color: #0B1F3A; min-height: 100vh; }
+  
+  .topbar { background: #0B1F3A; color: #F4F0E8; padding: 14px 24px; display: flex; justify-content: space-between; align-items: center; box-shadow: 0 2px 10px rgba(0,0,0,0.1); position: sticky; top: 0; z-index: 100; }
+  .topbar .brand { display: flex; align-items: center; gap: 12px; }
+  .topbar .brand-mark { width: 38px; height: 38px; background: rgba(184,152,90,0.15); border-radius: 9px; display: grid; place-items: center; font-family: 'Cormorant Garamond', serif; font-size: 24px; font-weight: 700; color: #B8985A; }
+  .topbar .brand-text { font-family: 'Cormorant Garamond', serif; font-size: 19px; font-weight: 600; }
+  .topbar .brand-sub { font-size: 10.5px; color: rgba(244,240,232,0.55); letter-spacing: 1.2px; text-transform: uppercase; margin-top: 2px; }
+  .topbar .actions { display: flex; gap: 12px; align-items: center; }
+  .topbar a.site-link { color: #B8985A; text-decoration: none; font-size: 13px; padding: 8px 14px; border: 1px solid rgba(184,152,90,0.4); border-radius: 6px; }
+  .topbar a.site-link:hover { background: rgba(184,152,90,0.15); }
+  .topbar .logout { background: transparent; color: #F4F0E8; border: 1px solid rgba(244,240,232,0.2); padding: 8px 14px; border-radius: 6px; font-family: inherit; font-size: 13px; cursor: pointer; }
+  .topbar .logout:hover { background: rgba(255,255,255,0.1); }
+  
+  .container { max-width: 1280px; margin: 0 auto; padding: 30px 24px; }
+  
+  .welcome { background: linear-gradient(135deg, #0B1F3A 0%, #1a3158 100%); color: #F4F0E8; padding: 32px; border-radius: 16px; margin-bottom: 30px; position: relative; overflow: hidden; }
+  .welcome::before { content: 'Lex'; position: absolute; right: -20px; top: -30px; font-family: 'Cormorant Garamond', serif; font-size: 180px; color: rgba(184,152,90,0.08); font-style: italic; line-height: 1; }
+  .welcome h1 { font-family: 'Cormorant Garamond', serif; font-size: 32px; font-weight: 500; margin-bottom: 10px; position: relative; z-index: 1; }
+  .welcome p { font-size: 14.5px; color: rgba(244,240,232,0.7); line-height: 1.6; max-width: 600px; position: relative; z-index: 1; }
+  
+  .section-title { font-family: 'Cormorant Garamond', serif; font-size: 26px; font-weight: 600; margin: 36px 0 18px; }
+  .section-title:first-of-type { margin-top: 0; }
+  
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 20px; }
+  .card { background: #fff; border-radius: 14px; padding: 24px; cursor: pointer; transition: all 0.2s; border: 1px solid rgba(11,31,58,0.08); display: block; }
+  .card:hover { transform: translateY(-3px); box-shadow: 0 10px 30px rgba(11,31,58,0.10); border-color: #B8985A; }
+  .card-icon { width: 48px; height: 48px; background: rgba(184,152,90,0.12); border-radius: 11px; display: grid; place-items: center; margin-bottom: 18px; font-size: 22px; }
+  .card h3 { font-family: 'Cormorant Garamond', serif; font-size: 22px; font-weight: 600; margin-bottom: 8px; }
+  .card p { font-size: 13.5px; color: #6b7280; line-height: 1.55; }
+  
+  .editor-view { display: none; }
+  .editor-view.active { display: block; }
+  .back-link { display: inline-flex; align-items: center; gap: 8px; color: #B8985A; font-size: 14px; font-weight: 600; margin-bottom: 20px; padding: 8px 0; cursor: pointer; border: none; background: none; font-family: inherit; }
+  .back-link:hover { text-decoration: underline; }
+  .editor-header { background: #fff; padding: 24px 28px; border-radius: 14px 14px 0 0; border: 1px solid rgba(11,31,58,0.08); border-bottom: none; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; }
+  .editor-header h2 { font-family: 'Cormorant Garamond', serif; font-size: 28px; font-weight: 600; }
+  .editor-header p { font-size: 13.5px; color: #6b7280; margin-top: 6px; }
+  .editor-body { background: #fff; padding: 28px; border-radius: 0 0 14px 14px; border: 1px solid rgba(11,31,58,0.08); border-top: none; }
+  
+  .form-field { margin-bottom: 20px; }
+  .form-field label { display: block; font-size: 12px; font-weight: 700; letter-spacing: 1px; text-transform: uppercase; color: #6b7280; margin-bottom: 8px; }
+  .form-field input, .form-field textarea, .form-field select {
+    width: 100%; padding: 12px 14px; border: 1.5px solid rgba(11,31,58,0.12);
+    border-radius: 8px; font-family: inherit; font-size: 14.5px;
+    background: #fafbfc; transition: all 0.2s;
+  }
+  .form-field input:focus, .form-field textarea:focus, .form-field select:focus {
+    outline: none; border-color: #B8985A; background: #fff;
+  }
+  .form-field textarea { resize: vertical; min-height: 100px; line-height: 1.6; }
+  .form-field .hint { font-size: 12px; color: #9ca3af; margin-top: 6px; }
+  
+  .form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+  @media(max-width:640px){ .form-grid { grid-template-columns: 1fr; } }
+  
+  .save-bar {
+    position: sticky; bottom: 0; background: #fff; padding: 16px 28px;
+    border-radius: 0 0 14px 14px; border: 1px solid rgba(11,31,58,0.08);
+    border-top: 1px solid rgba(11,31,58,0.08); display: flex; gap: 12px;
+    align-items: center; margin-top: 0; flex-wrap: wrap;
+  }
+  .btn { padding: 12px 22px; border-radius: 8px; font-family: inherit; font-size: 14px; font-weight: 600; cursor: pointer; border: none; transition: all 0.2s; }
+  .btn-primary { background: #0B1F3A; color: #B8985A; }
+  .btn-primary:hover { background: #1a3158; }
+  .btn-secondary { background: #f5f7fa; color: #0B1F3A; border: 1px solid rgba(11,31,58,0.12); }
+  .btn-danger { background: #fee2e2; color: #dc2626; border: 1px solid #fca5a5; }
+  .btn-danger:hover { background: #fecaca; }
+  .btn-success { background: #B8985A; color: #fff; }
+  .btn-success:hover { background: #a08349; }
+  .save-status { margin-left: auto; font-size: 13px; color: #16a34a; display: none; font-weight: 500; }
+  .save-status.show { display: inline-block; }
+  .save-status.error { color: #dc2626; }
+  
+  .notice { background: #fef3c7; border-left: 4px solid #f59e0b; padding: 14px 16px; border-radius: 8px; font-size: 13.5px; color: #92400e; line-height: 1.6; margin-bottom: 20px; }
+  .notice strong { color: #78350f; }
+  
+  /* Repeater (list items) */
+  .repeater-item {
+    background: #fafbfc; padding: 18px; border-radius: 10px;
+    margin-bottom: 14px; border: 1px solid rgba(11,31,58,0.08);
+    position: relative;
+  }
+  .repeater-item .item-num { font-size: 11px; color: #9ca3af; letter-spacing: 1px; text-transform: uppercase; font-weight: 700; margin-bottom: 12px; display: flex; justify-content: space-between; align-items: center; }
+  .repeater-item .remove-btn { background: transparent; border: none; color: #dc2626; cursor: pointer; font-size: 18px; padding: 4px 8px; border-radius: 4px; }
+  .repeater-item .remove-btn:hover { background: #fee2e2; }
+  
+  .add-item-btn {
+    width: 100%; padding: 14px; background: rgba(184,152,90,0.08);
+    border: 2px dashed rgba(184,152,90,0.4); border-radius: 10px;
+    color: #B8985A; font-weight: 600; font-size: 14px; cursor: pointer;
+    font-family: inherit; margin-top: 8px;
+  }
+  .add-item-btn:hover { background: rgba(184,152,90,0.15); border-color: #B8985A; }
+  
+  /* Item list (hizmetler/blog) */
+  .item-row {
+    background: #fff; border: 1px solid rgba(11,31,58,0.08);
+    border-radius: 10px; padding: 16px 20px;
+    display: flex; justify-content: space-between; align-items: center;
+    transition: all 0.2s; margin-bottom: 10px; gap: 12px;
+  }
+  .item-row:hover { border-color: #B8985A; }
+  .item-row .info { flex: 1; min-width: 0; }
+  .item-row .title { font-weight: 600; font-size: 15px; margin-bottom: 3px; }
+  .item-row .meta { font-size: 12px; color: #9ca3af; }
+  .item-row .actions-row { display: flex; gap: 6px; }
+  .item-row .actions-row button {
+    padding: 8px 14px; font-size: 12.5px; border-radius: 6px;
+    border: 1px solid rgba(11,31,58,0.12); background: #fafbfc;
+    cursor: pointer; font-family: inherit; font-weight: 500;
+  }
+  .item-row .actions-row button:hover { background: #fff; border-color: #B8985A; }
+  .item-row .actions-row .delete-btn { color: #dc2626; }
+  .item-row .actions-row .delete-btn:hover { background: #fee2e2; border-color: #fca5a5; }
+  
+  /* Profile photo uploader */
+  .photo-uploader {
+    display: flex; align-items: center; gap: 20px; flex-wrap: wrap;
+    background: #fafbfc; padding: 20px; border-radius: 10px;
+    border: 1px solid rgba(11,31,58,0.08); margin-bottom: 20px;
+  }
+  .photo-preview {
+    width: 110px; height: 110px; border-radius: 50%;
+    background: #e5e7eb; overflow: hidden;
+    border: 3px solid #B8985A; flex-shrink: 0;
+  }
+  .photo-preview img { width: 100%; height: 100%; object-fit: cover; }
+  .photo-actions { flex: 1; min-width: 200px; }
+  .photo-actions h4 { font-size: 14px; font-weight: 600; margin-bottom: 6px; }
+  .photo-actions p { font-size: 12.5px; color: #6b7280; margin-bottom: 12px; line-height: 1.5; }
+  .upload-input { display: none; }
+  .upload-btn {
+    display: inline-block; padding: 10px 18px; background: #0B1F3A;
+    color: #B8985A; border-radius: 8px; cursor: pointer;
+    font-size: 13px; font-weight: 600; transition: all 0.2s;
+  }
+  .upload-btn:hover { background: #1a3158; }
+  
+  /* Rich text editor */
+  .rt-toolbar {
+    display: flex; gap: 4px; padding: 6px;
+    background: #f5f7fa; border-radius: 8px 8px 0 0;
+    border: 1px solid rgba(11,31,58,0.12); border-bottom: none;
+    flex-wrap: wrap;
+  }
+  .rt-toolbar button {
+    background: transparent; border: none; padding: 6px 10px;
+    font-size: 13px; cursor: pointer; border-radius: 4px;
+    font-family: inherit; font-weight: 600; color: #6b7280;
+  }
+  .rt-toolbar button:hover { background: #fff; color: #0B1F3A; }
+  .rt-editor {
+    min-height: 200px; padding: 14px; background: #fff;
+    border: 1.5px solid rgba(11,31,58,0.12); border-radius: 0 0 8px 8px;
+    font-family: inherit; font-size: 14.5px; line-height: 1.7;
+    outline: none; overflow-y: auto;
+  }
+  .rt-editor:focus { border-color: #B8985A; }
+  .rt-editor h2 { font-family: 'Cormorant Garamond', serif; font-size: 22px; margin: 12px 0 8px; }
+  .rt-editor h3 { font-family: 'Cormorant Garamond', serif; font-size: 18px; margin: 10px 0 6px; }
+  .rt-editor p { margin-bottom: 10px; }
+  .rt-editor ul { margin: 10px 0 10px 20px; }
+  .rt-editor li { margin-bottom: 4px; }
+  
+  /* Loader */
+  .loader { display: inline-block; width: 16px; height: 16px; border: 2px solid rgba(184,152,90,0.3); border-top-color: #B8985A; border-radius: 50%; animation: spin 0.8s linear infinite; vertical-align: middle; margin-right: 8px; }
+  @keyframes spin { to { transform: rotate(360deg); } }
+  
+  /* Modal */
+  .modal-backdrop {
+    position: fixed; inset: 0; background: rgba(11,31,58,0.6);
+    backdrop-filter: blur(4px); z-index: 200;
+    display: none; place-items: center; padding: 20px;
+  }
+  .modal-backdrop.show { display: grid; }
+  .modal {
+    background: #fff; border-radius: 16px; padding: 28px;
+    max-width: 480px; width: 100%; box-shadow: 0 25px 60px rgba(0,0,0,0.4);
+  }
+  .modal h3 { font-family: 'Cormorant Garamond', serif; font-size: 24px; margin-bottom: 10px; }
+  .modal p { color: #6b7280; margin-bottom: 20px; line-height: 1.6; }
+  .modal .modal-actions { display: flex; gap: 10px; justify-content: flex-end; }
+  
+  @media (max-width: 640px) {
+    .topbar { padding: 12px 16px; flex-wrap: wrap; gap: 10px; }
+    .topbar .brand-text { font-size: 16px; }
+    .topbar a.site-link, .topbar .logout { font-size: 12px; padding: 6px 10px; }
+    .container { padding: 20px 14px; }
+    .welcome { padding: 22px; }
+    .welcome h1 { font-size: 24px; }
+    .editor-header { padding: 20px; }
+    .editor-body { padding: 20px; }
+    .save-bar { padding: 14px 20px; }
+  }
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="brand">
+    <div class="brand-mark">M</div>
+    <div>
+      <div class="brand-text">Yönetim Paneli</div>
+      <div class="brand-sub" id="userLabel">AS HUKUK OFİSİ</div>
+    </div>
+  </div>
+  <div class="actions">
+    <a href="/" target="_blank" class="site-link">↗ Siteyi Aç</a>
+    <button class="logout" id="logoutBtn">Çıkış</button>
+  </div>
+</header>
+
+<main class="container">
+  <!-- ANA EKRAN -->
+  <div id="mainView">
+    <div class="welcome">
+      <h1>Hoş geldiniz, <span id="userName" style="font-style:italic">Mehmet Akif Bey</span>!</h1>
+      <p>Sitenin her bölümünü buradan yönetebilirsiniz. Bir değişiklik yaptıktan sonra "Kaydet" butonuna basmanız yeterli — site 1-2 dakika içinde otomatik güncellenir.</p>
+    </div>
+
+    <h2 class="section-title">⚙️ Genel Ayarlar</h2>
+    <div class="grid">
+      <div class="card" onclick="openEditor('iletisim')">
+        <div class="card-icon">📞</div>
+        <h3>İletişim Bilgileri</h3>
+        <p>Telefon, WhatsApp, e-posta, büro adresi, çalışma saatleri.</p>
+      </div>
+      <div class="card" onclick="openEditor('hakkimda')">
+        <div class="card-icon">👤</div>
+        <h3>Hakkımda & Fotoğraf</h3>
+        <p>Profil fotoğrafı, biyografi, eğitim, çalışma prensipleri.</p>
+      </div>
+      <div class="card" onclick="openEditor('anasayfa')">
+        <div class="card-icon">🏠</div>
+        <h3>Anasayfa İçeriği</h3>
+        <p>Hero başlığı, açıklama metni, istatistik rakamları.</p>
+      </div>
+    </div>
+
+    <h2 class="section-title">📋 İçerik Yönetimi</h2>
+    <div class="grid">
+      <div class="card" onclick="openList('hizmetler')">
+        <div class="card-icon">⚖️</div>
+        <h3>Hizmetler</h3>
+        <p>Hukuki hizmet alanları. <strong>Ekle, düzenle, sil.</strong></p>
+      </div>
+      <div class="card" onclick="openList('blog')">
+        <div class="card-icon">📝</div>
+        <h3>Blog Yazıları</h3>
+        <p>Hukuki rehber yazıları. <strong>Ekle, düzenle, sil.</strong></p>
+      </div>
+      <div class="card" onclick="openEditor('yorumlar')">
+        <div class="card-icon">💬</div>
+        <h3>Müvekkil Yorumları</h3>
+        <p>Anasayfada görünen müvekkil yorumları. <strong>Ekle, sil.</strong></p>
+      </div>
+      <div class="card" onclick="openEditor('sss')">
+        <div class="card-icon">❓</div>
+        <h3>Sıkça Sorulanlar</h3>
+        <p>İletişim sayfasındaki SSS bölümü. <strong>Ekle, sil.</strong></p>
+      </div>
+      <div class="card" onclick="openEditor('surec')">
+        <div class="card-icon">🔄</div>
+        <h3>Çalışma Süreci</h3>
+        <p>Anasayfadaki 4 adımlı çalışma süreci kutucukları.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- EDİTÖR -->
+  <div class="editor-view" id="editorView">
+    <button class="back-link" onclick="closeEditor()">← Ana Menüye Dön</button>
+    <div class="editor-header">
+      <div>
+        <h2 id="editorTitle">Düzenle</h2>
+        <p id="editorDescription">İçeriği düzenleyin</p>
+      </div>
+      <div id="editorHeaderActions"></div>
+    </div>
+    <div class="editor-body" id="editorBody"></div>
+    <div class="save-bar" id="saveBar">
+      <button class="btn btn-secondary" onclick="closeEditor()">İptal</button>
+      <button class="btn btn-primary" onclick="saveContent()" id="saveBtn">💾 Kaydet ve Yayınla</button>
+      <span class="save-status" id="saveStatus"></span>
+    </div>
+  </div>
+</main>
+
+<div class="modal-backdrop" id="modalBackdrop">
+  <div class="modal">
+    <h3 id="modalTitle">Onay</h3>
+    <p id="modalText">Emin misiniz?</p>
+    <div class="modal-actions">
+      <button class="btn btn-secondary" onclick="closeModal()">İptal</button>
+      <button class="btn btn-danger" id="modalConfirmBtn">Evet</button>
+    </div>
+  </div>
+</div>
+
+<script>
+// ===== YETKİ KONTROLÜ =====
+if (!sessionStorage.getItem('admin_auth')) {
+  window.location.href = 'index.html';
+}
+const username = sessionStorage.getItem('admin_user') || 'admin';
+document.getElementById('userName').textContent = username === 'mehmet' ? 'Mehmet Akif Bey' : 'Yönetici';
+document.getElementById('userLabel').textContent = `Giriş: ${username.toUpperCase()}`;
+
+document.getElementById('logoutBtn').onclick = () => {
+  if (confirm('Çıkış yapmak istediğinize emin misiniz?')) {
+    sessionStorage.clear();
+    window.location.href = 'index.html';
+  }
+};
+
+// ===== STATE =====
+let currentSection = null;
+let currentData = null;
+let currentSlug = null;
+let currentMode = null; // 'single' | 'list' | 'new' | 'edit'
+let allFiles = {};
+
+// ===== HELPERS =====
+const esc = s => s === null || s === undefined ? '' : String(s).replace(/&/g,'&amp;').replace(/"/g,'&quot;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
+const escAttr = s => esc(s).replace(/'/g,'&#39;');
+
+function showModal(title, text, onConfirm) {
+  document.getElementById('modalTitle').textContent = title;
+  document.getElementById('modalText').textContent = text;
+  document.getElementById('modalBackdrop').classList.add('show');
+  document.getElementById('modalConfirmBtn').onclick = () => {
+    closeModal();
+    onConfirm();
+  };
+}
+function closeModal() { document.getElementById('modalBackdrop').classList.remove('show'); }
+
+function slugify(text) {
+  const trMap = { 'ç':'c','ğ':'g','ı':'i','İ':'i','ö':'o','ş':'s','ü':'u','Ç':'c','Ğ':'g','I':'i','Ö':'o','Ş':'s','Ü':'u' };
+  return String(text).toLowerCase().replace(/[çğıİöşüÇĞIÖŞÜ]/g, ch => trMap[ch] || ch)
+    .replace(/[^a-z0-9\s-]/g, '').trim().replace(/\s+/g, '-').replace(/-+/g, '-').substring(0, 60);
+}
+
+// ===== EDITORS - GENEL AYARLAR =====
+async function openEditor(section) {
+  currentSection = section;
+  currentMode = 'single';
+  currentSlug = null;
+  
+  const titles = {
+    iletisim: { title: '📞 İletişim Bilgileri', desc: 'Telefon, e-posta, adres, çalışma saatleri' },
+    hakkimda: { title: '👤 Hakkımda Bilgileri', desc: 'Profil fotoğrafı, biyografi, eğitim, prensipler' },
+    anasayfa: { title: '🏠 Anasayfa İçeriği', desc: 'Hero başlığı ve istatistikler' },
+    yorumlar: { title: '💬 Müvekkil Yorumları', desc: 'Anasayfada görünen yorumlar' },
+    sss: { title: '❓ Sıkça Sorulan Sorular', desc: 'İletişim sayfasındaki SSS' },
+    surec: { title: '🔄 Çalışma Süreci', desc: 'Anasayfadaki 4 adımlı süreç' }
+  };
+  const info = titles[section];
+  document.getElementById('editorTitle').textContent = info.title;
+  document.getElementById('editorDescription').textContent = info.desc;
+  document.getElementById('editorHeaderActions').innerHTML = '';
+  document.getElementById('mainView').style.display = 'none';
+  document.getElementById('editorView').classList.add('active');
+  document.getElementById('saveBar').style.display = 'flex';
+  document.getElementById('editorBody').innerHTML = '<p style="color:#9ca3af"><span class="loader"></span>Veriler yükleniyor...</p>';
+  
+  try {
+    const path = (section === 'iletisim' || section === 'hakkimda' || section === 'anasayfa')
+      ? `/data/ayarlar/${section}.json` : `/data/${section}.json`;
+    const res = await fetch(path + '?t=' + Date.now());
+    currentData = await res.json();
+    renderForm(section);
+  } catch (e) {
+    document.getElementById('editorBody').innerHTML = '<p style="color:#dc2626">Veri yüklenemedi: ' + e.message + '</p>';
+  }
+}
+
+// ===== FORM RENDERS =====
+function renderForm(section) {
+  let html = '';
+  const d = currentData;
+  
+  if (section === 'iletisim') {
+    html = `
+      <div class="form-grid">
+        <div class="form-field">
+          <label>Avukat Adı (tam, Av. ile)</label>
+          <input data-key="avukat_adi" value="${escAttr(d.avukat_adi)}">
+        </div>
+        <div class="form-field">
+          <label>Avukat Adı (kısa)</label>
+          <input data-key="avukat_kisa" value="${escAttr(d.avukat_kisa)}">
+        </div>
+      </div>
+      <div class="form-grid">
+        <div class="form-field">
+          <label>Ofis Adı</label>
+          <input data-key="ofis_adi" value="${escAttr(d.ofis_adi)}">
+        </div>
+        <div class="form-field">
+          <label>Şehir</label>
+          <input data-key="sehir" value="${escAttr(d.sehir)}">
+        </div>
+      </div>
+      <div class="form-field">
+        <label>Baro</label>
+        <input data-key="baro" value="${escAttr(d.baro)}">
+      </div>
+      <h3 style="font-family:'Cormorant Garamond',serif;font-size:20px;margin:24px 0 14px;font-weight:600;border-top:1px solid rgba(11,31,58,0.08);padding-top:20px">İletişim</h3>
+      <div class="form-grid">
+        <div class="form-field">
+          <label>Telefon (Görünür)</label>
+          <input data-key="telefon_goster" value="${escAttr(d.telefon_goster)}">
+          <div class="hint">Örnek: +90 546 496 99 07</div>
+        </div>
+        <div class="form-field">
+          <label>Telefon (Link için)</label>
+          <input data-key="telefon_link" value="${escAttr(d.telefon_link)}">
+          <div class="hint">Örnek: +905464969907</div>
+        </div>
+      </div>
+      <div class="form-grid">
+        <div class="form-field">
+          <label>WhatsApp Numarası</label>
+          <input data-key="whatsapp" value="${escAttr(d.whatsapp)}">
+          <div class="hint">+ olmadan, 90 ile başlasın: 905464969907</div>
+        </div>
+        <div class="form-field">
+          <label>E-Posta</label>
+          <input type="email" data-key="email" value="${escAttr(d.email)}">
+        </div>
+      </div>
+      <h3 style="font-family:'Cormorant Garamond',serif;font-size:20px;margin:24px 0 14px;font-weight:600;border-top:1px solid rgba(11,31,58,0.08);padding-top:20px">Adres</h3>
+      <div class="form-field">
+        <label>Tam Adres (tek satır)</label>
+        <input data-key="adres_tek" value="${escAttr(d.adres_tek)}">
+      </div>
+      <div class="form-grid">
+        <div class="form-field">
+          <label>Adres Satır 1</label>
+          <input data-key="adres_1" value="${escAttr(d.adres_1)}">
+        </div>
+        <div class="form-field">
+          <label>Adres Satır 2</label>
+          <input data-key="adres_2" value="${escAttr(d.adres_2)}">
+        </div>
+      </div>
+      <div class="form-grid">
+        <div class="form-field">
+          <label>Adres Satır 3</label>
+          <input data-key="adres_3" value="${escAttr(d.adres_3)}">
+        </div>
+        <div class="form-field">
+          <label>Adres Satır 4</label>
+          <input data-key="adres_4" value="${escAttr(d.adres_4)}">
+        </div>
+      </div>
+      <h3 style="font-family:'Cormorant Garamond',serif;font-size:20px;margin:24px 0 14px;font-weight:600;border-top:1px solid rgba(11,31,58,0.08);padding-top:20px">Çalışma</h3>
+      <div class="form-grid">
+        <div class="form-field">
+          <label>Çalışma Saatleri</label>
+          <input data-key="calisma_saatleri" value="${escAttr(d.calisma_saatleri)}">
+        </div>
+        <div class="form-field">
+          <label>Çalışma Detayı</label>
+          <input data-key="calisma_gunleri_detay" value="${escAttr(d.calisma_gunleri_detay)}">
+        </div>
+      </div>
+      <div class="form-field">
+        <label>Google Haritalar URL</label>
+        <input data-key="harita_url" value="${escAttr(d.harita_url)}">
+      </div>
+      <div class="form-field">
+        <label>Google Haritalar Embed URL</label>
+        <input data-key="harita_embed" value="${escAttr(d.harita_embed)}">
+      </div>
+    `;
+  } else if (section === 'hakkimda') {
+    html = `
+      <div class="photo-uploader">
+        <div class="photo-preview"><img src="${d.foto || '/assets/akif.webp'}" id="photoPreview" alt="Profil"></div>
+        <div class="photo-actions">
+          <h4>Profil Fotoğrafı</h4>
+          <p>Hakkımda ve anasayfada görünür. JPG, PNG, WebP. En iyi sonuç için 800x800 px kare.</p>
+          <label class="upload-btn">
+            📷 Yeni Fotoğraf Yükle
+            <input type="file" class="upload-input" id="photoInput" accept="image/*">
+          </label>
+          <input type="hidden" data-key="foto" id="photoHidden" value="${escAttr(d.foto || '/assets/akif.webp')}">
+        </div>
+      </div>
+      <div class="form-grid">
+        <div class="form-field"><label>Pozisyon</label>
+          <input data-key="pozisyon" value="${escAttr(d.pozisyon)}"></div>
+        <div class="form-field"><label>Eğitim Özet (tek satır)</label>
+          <input data-key="egitim" value="${escAttr(d.egitim)}"></div>
+      </div>
+      <div class="form-grid">
+        <div class="form-field"><label>Üniversite</label>
+          <input data-key="universite" value="${escAttr(d.universite)}"></div>
+        <div class="form-field"><label>Mezuniyet Yılı</label>
+          <input data-key="mezuniyet_yili" value="${escAttr(d.mezuniyet_yili)}"></div>
+      </div>
+      <div class="form-field"><label>Anasayfa Alıntısı</label>
+        <textarea data-key="alinti">${esc(d.alinti)}</textarea></div>
+      <div class="form-field"><label>Hakkımda Sayfası Kısa Tanıtım</label>
+        <textarea data-key="kisa_tanitim">${esc(d.kisa_tanitim)}</textarea></div>
+      
+      <h3 style="font-family:'Cormorant Garamond',serif;font-size:20px;margin:24px 0 14px;font-weight:600;border-top:1px solid rgba(11,31,58,0.08);padding-top:20px">Biyografi Paragrafları</h3>
+      <div id="biyografi_list">${d.biyografi.map((p,i)=>`
+        <div class="repeater-item" data-rep="biyografi" data-idx="${i}">
+          <div class="item-num">Paragraf ${i+1}
+            <button class="remove-btn" onclick="removeItem('biyografi',${i})" title="Sil">✕</button>
+          </div>
+          <textarea data-key="biyografi[${i}]" style="min-height:90px">${esc(p)}</textarea>
+          <div class="hint">HTML kullanabilirsiniz: &lt;strong&gt;kalın&lt;/strong&gt;</div>
+        </div>`).join('')}</div>
+      <button class="add-item-btn" onclick="addBiyografi()">+ Yeni Paragraf Ekle</button>
+      
+      <h3 style="font-family:'Cormorant Garamond',serif;font-size:20px;margin:24px 0 14px;font-weight:600;border-top:1px solid rgba(11,31,58,0.08);padding-top:20px">Özellikler (Hakkımda Sayfasındaki 4 Kutu)</h3>
+      <div id="ozellikler_list">${d.ozellikler.map((o,i)=>`
+        <div class="repeater-item" data-rep="ozellikler" data-idx="${i}">
+          <div class="item-num">Özellik ${i+1}
+            <button class="remove-btn" onclick="removeItem('ozellikler',${i})" title="Sil">✕</button>
+          </div>
+          <div class="form-grid">
+            <div class="form-field"><label>Başlık</label>
+              <input data-key="ozellikler[${i}].baslik" value="${escAttr(o.baslik)}"></div>
+            <div class="form-field"><label>İkon</label>
+              <select data-key="ozellikler[${i}].ikon">
+                ${['shield-check','clock','doc','activity','scale','users'].map(v=>
+                  `<option value="${v}" ${o.ikon===v?'selected':''}>${v}</option>`).join('')}
+              </select></div>
+          </div>
+          <div class="form-field"><label>Açıklama</label>
+            <input data-key="ozellikler[${i}].aciklama" value="${escAttr(o.aciklama)}"></div>
+        </div>`).join('')}</div>
+      <button class="add-item-btn" onclick="addOzellik()">+ Yeni Özellik Ekle</button>
+      
+      <h3 style="font-family:'Cormorant Garamond',serif;font-size:20px;margin:24px 0 14px;font-weight:600;border-top:1px solid rgba(11,31,58,0.08);padding-top:20px">Çalışma Prensipleri</h3>
+      <div id="prensipler_list">${(d.prensipler||[]).map((p,i)=>`
+        <div class="repeater-item" data-rep="prensipler" data-idx="${i}">
+          <div class="item-num">Prensip ${i+1}
+            <button class="remove-btn" onclick="removeItem('prensipler',${i})">✕</button>
+          </div>
+          <div class="form-grid">
+            <div class="form-field"><label>Numara</label>
+              <input data-key="prensipler[${i}].numara" value="${escAttr(p.numara)}"></div>
+            <div class="form-field"><label>Başlık</label>
+              <input data-key="prensipler[${i}].baslik" value="${escAttr(p.baslik)}"></div>
+          </div>
+          <div class="form-field"><label>Açıklama</label>
+            <textarea data-key="prensipler[${i}].aciklama">${esc(p.aciklama)}</textarea></div>
+        </div>`).join('')}</div>
+      <button class="add-item-btn" onclick="addPrensip()">+ Yeni Prensip Ekle</button>
+    `;
+    setTimeout(setupPhotoUpload, 50);
+  } else if (section === 'anasayfa') {
+    html = `
+      <div class="form-field"><label>Hero Üst Etiket</label>
+        <input data-key="hero_eyebrow" value="${escAttr(d.hero_eyebrow)}"></div>
+      <div class="form-field"><label>Hero Başlığı (HTML kabul eder)</label>
+        <textarea data-key="hero_baslik" style="min-height:80px">${esc(d.hero_baslik)}</textarea>
+        <div class="hint">İtalik için: &lt;span class="italic"&gt;...&lt;/span&gt;</div>
+      </div>
+      <div class="form-field"><label>Hero Açıklaması</label>
+        <textarea data-key="hero_aciklama">${esc(d.hero_aciklama)}</textarea></div>
+      <div class="form-grid">
+        <div class="form-field"><label>Buton 1 Yazısı</label>
+          <input data-key="hero_cta_1" value="${escAttr(d.hero_cta_1)}"></div>
+        <div class="form-field"><label>Buton 2 Yazısı</label>
+          <input data-key="hero_cta_2" value="${escAttr(d.hero_cta_2)}"></div>
+      </div>
+      <h3 style="font-family:'Cormorant Garamond',serif;font-size:20px;margin:24px 0 14px;font-weight:600;border-top:1px solid rgba(11,31,58,0.08);padding-top:20px">İstatistikler (3 Adet)</h3>
+      ${d.istatistikler.map((s,i)=>`
+        <div class="repeater-item">
+          <div class="item-num">İstatistik ${i+1}</div>
+          <div class="form-grid">
+            <div class="form-field"><label>Rakam</label>
+              <input data-key="istatistikler[${i}].rakam" value="${escAttr(s.rakam)}"></div>
+            <div class="form-field"><label>Ek (+, %, ·)</label>
+              <input data-key="istatistikler[${i}].ek" value="${escAttr(s.ek)}"></div>
+          </div>
+          <div class="form-field"><label>Etiket</label>
+            <input data-key="istatistikler[${i}].etiket" value="${escAttr(s.etiket)}"></div>
+        </div>`).join('')}
+      <div class="form-field"><label>Hizmetler Bölüm Başlığı</label>
+        <input data-key="hizmetler_baslik" value="${escAttr(d.hizmetler_baslik)}"></div>
+      <div class="form-field"><label>Hizmetler Bölüm Açıklaması</label>
+        <textarea data-key="hizmetler_aciklama">${esc(d.hizmetler_aciklama)}</textarea></div>
+    `;
+  } else if (section === 'yorumlar') {
+    html = `<p style="color:#6b7280;margin-bottom:16px;font-size:14px">Müvekkil yorumları aşağıdadır. Yeni ekleyin, var olanları düzenleyin veya silin.</p>`;
+    html += '<div id="yorumlar_list">' + d.liste.map((y,i)=>renderYorum(y,i)).join('') + '</div>';
+    html += '<button class="add-item-btn" onclick="addYorum()">+ Yeni Yorum Ekle</button>';
+  } else if (section === 'sss') {
+    html = `<p style="color:#6b7280;margin-bottom:16px;font-size:14px">İletişim sayfasındaki sıkça sorulanlar.</p>`;
+    html += '<div id="sss_list">' + d.liste.map((s,i)=>renderSSS(s,i)).join('') + '</div>';
+    html += '<button class="add-item-btn" onclick="addSSS()">+ Yeni Soru Ekle</button>';
+  } else if (section === 'surec') {
+    html = `
+      <div class="form-field"><label>Bölüm Başlığı (HTML kabul eder)</label>
+        <input data-key="baslik" value="${escAttr(d.baslik)}"></div>
+      <div class="form-field"><label>Bölüm Açıklaması</label>
+        <textarea data-key="aciklama">${esc(d.aciklama)}</textarea></div>
+      <h3 style="font-family:'Cormorant Garamond',serif;font-size:20px;margin:24px 0 14px;font-weight:600;border-top:1px solid rgba(11,31,58,0.08);padding-top:20px">4 Adım</h3>
+      ${d.liste.map((s,i)=>`
+        <div class="repeater-item">
+          <div class="item-num">Adım ${i+1}</div>
+          <div class="form-grid">
+            <div class="form-field"><label>Numara</label>
+              <input data-key="liste[${i}].numara" value="${escAttr(s.numara)}"></div>
+            <div class="form-field"><label>Başlık</label>
+              <input data-key="liste[${i}].baslik" value="${escAttr(s.baslik)}"></div>
+          </div>
+          <div class="form-field"><label>Açıklama</label>
+            <textarea data-key="liste[${i}].aciklama">${esc(s.aciklama)}</textarea></div>
+        </div>`).join('')}
+    `;
+  }
+  
+  document.getElementById('editorBody').innerHTML = html;
+}
+
+function renderYorum(y, i) {
+  return `<div class="repeater-item" data-rep="liste" data-idx="${i}">
+    <div class="item-num">Yorum ${i+1}
+      <button class="remove-btn" onclick="removeItem('liste',${i})">✕ Sil</button>
+    </div>
+    <div class="form-field"><label>Yorum Metni</label>
+      <textarea data-key="liste[${i}].metin">${esc(y.metin)}</textarea></div>
+    <div class="form-grid">
+      <div class="form-field"><label>İsim</label>
+        <input data-key="liste[${i}].isim" value="${escAttr(y.isim)}"></div>
+      <div class="form-field"><label>Baş Harfler</label>
+        <input data-key="liste[${i}].avatar" value="${escAttr(y.avatar)}" maxlength="3"></div>
+    </div>
+    <div class="form-grid">
+      <div class="form-field"><label>Konu/Bölge</label>
+        <input data-key="liste[${i}].konu" value="${escAttr(y.konu)}"></div>
+      <div class="form-field"><label>Yıldız (1-5)</label>
+        <input type="number" min="1" max="5" data-key="liste[${i}].yildiz" value="${y.yildiz || 5}"></div>
+    </div>
+  </div>`;
+}
+
+function renderSSS(s, i) {
+  return `<div class="repeater-item" data-rep="liste" data-idx="${i}">
+    <div class="item-num">Soru ${i+1}
+      <button class="remove-btn" onclick="removeItem('liste',${i})">✕ Sil</button>
+    </div>
+    <div class="form-field"><label>Soru</label>
+      <input data-key="liste[${i}].soru" value="${escAttr(s.soru)}"></div>
+    <div class="form-field"><label>Cevap (HTML kabul eder)</label>
+      <textarea data-key="liste[${i}].cevap" style="min-height:90px">${esc(s.cevap)}</textarea></div>
+  </div>`;
+}
+
+// ===== ITEM EKLEME/SİLME =====
+function collectCurrentData() {
+  const inputs = document.querySelectorAll('[data-key]');
+  inputs.forEach(input => {
+    const key = input.dataset.key;
+    let value = input.value;
+    if (input.type === 'number') value = Number(value);
+    setNested(currentData, key, value);
+  });
+}
+
+function addBiyografi() {
+  collectCurrentData();
+  currentData.biyografi.push('Yeni paragraf...');
+  renderForm('hakkimda');
+}
+function addOzellik() {
+  collectCurrentData();
+  currentData.ozellikler.push({baslik:'Yeni Özellik', aciklama:'Açıklama', ikon:'shield-check'});
+  renderForm('hakkimda');
+}
+function addPrensip() {
+  collectCurrentData();
+  if (!currentData.prensipler) currentData.prensipler = [];
+  const n = String(currentData.prensipler.length + 1).padStart(2,'0');
+  currentData.prensipler.push({numara:n, baslik:'Yeni Prensip', aciklama:'Açıklama'});
+  renderForm('hakkimda');
+}
+function addYorum() {
+  collectCurrentData();
+  currentData.liste.push({metin:'Yeni yorum metni...', avatar:'XX', isim:'İsim Soyisim', konu:'Konu', yildiz:5});
+  renderForm('yorumlar');
+}
+function addSSS() {
+  collectCurrentData();
+  currentData.liste.push({soru:'Yeni soru?', cevap:'Cevap metni'});
+  renderForm('sss');
+}
+function removeItem(field, idx) {
+  if (!confirm('Bu öğeyi silmek istediğinize emin misiniz?')) return;
+  collectCurrentData();
+  if (Array.isArray(currentData[field])) {
+    currentData[field].splice(idx, 1);
+    if (currentSection === 'hakkimda') renderForm('hakkimda');
+    else renderForm(currentSection);
+  }
+}
+
+// ===== FOTOĞRAF YÜKLEME =====
+function setupPhotoUpload() {
+  const input = document.getElementById('photoInput');
+  const preview = document.getElementById('photoPreview');
+  const hidden = document.getElementById('photoHidden');
+  if (!input) return;
+  
+  input.addEventListener('change', async (e) => {
+    const file = e.target.files[0];
+    if (!file) return;
+    if (file.size > 3 * 1024 * 1024) {
+      alert('Dosya çok büyük. Lütfen 3 MB altında bir görsel seçin.');
+      return;
+    }
+    // Base64'e çevir, preview göster
+    const reader = new FileReader();
+    reader.onload = async () => {
+      preview.src = reader.result;
+      // Base64'ten arındır, kaydet
+      const base64Data = reader.result.split(',')[1];
+      const ext = file.name.split('.').pop().toLowerCase();
+      const fileName = `akif_${Date.now()}.${ext}`;
+      
+      // GitHub'a yükle
+      const btn = input.closest('.photo-actions').querySelector('.upload-btn');
+      const originalText = btn.innerHTML;
+      btn.innerHTML = '<span class="loader"></span>Yükleniyor...';
+      
+      try {
+        const res = await fetch('/api/upload', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({
+            path: `assets/uploads/${fileName}`,
+            content: base64Data,
+            auth: sessionStorage.getItem('admin_auth')
+          })
+        });
+        if (res.ok) {
+          hidden.value = `/assets/uploads/${fileName}`;
+          btn.innerHTML = '✅ Yüklendi! (Kaydete basmayı unutmayın)';
+          setTimeout(() => btn.innerHTML = originalText, 3000);
+        } else {
+          const err = await res.json();
+          throw new Error(err.error || 'Yükleme başarısız');
+        }
+      } catch (err) {
+        btn.innerHTML = '❌ Hata: ' + err.message;
+        setTimeout(() => btn.innerHTML = originalText, 4000);
+      }
+    };
+    reader.readAsDataURL(file);
+  });
+}
+
+// ===== HİZMETLER/BLOG LİSTE =====
+async function openList(section) {
+  currentSection = section;
+  currentMode = 'list';
+  const isHizmet = section === 'hizmetler';
+  document.getElementById('editorTitle').textContent = isHizmet ? '⚖️ Hizmetler' : '📝 Blog Yazıları';
+  document.getElementById('editorDescription').textContent = 'Listeyi yönetin: yeni ekleyin, düzenleyin, silin';
+  document.getElementById('editorHeaderActions').innerHTML = `
+    <button class="btn btn-success" onclick="newItem('${section}')">+ Yeni ${isHizmet ? 'Hizmet' : 'Yazı'} Ekle</button>
+  `;
+  document.getElementById('mainView').style.display = 'none';
+  document.getElementById('editorView').classList.add('active');
+  document.getElementById('saveBar').style.display = 'none';
+  document.getElementById('editorBody').innerHTML = '<p style="color:#9ca3af"><span class="loader"></span>Liste yükleniyor...</p>';
+  
+  // Liste GitHub API'sinden çekilecek
+  try {
+    const res = await fetch(`/api/list?folder=data/${section}&auth=${encodeURIComponent(sessionStorage.getItem('admin_auth'))}`);
+    if (!res.ok) throw new Error('Liste alınamadı');
+    const data = await res.json();
+    const files = data.files || [];
+    
+    // Her dosyanın içeriğini fetch ile çek (paralel)
+    const items = await Promise.all(files.map(async f => {
+      const slug = f.name.replace('.json', '');
+      try {
+        const r = await fetch(`/data/${section}/${f.name}?t=${Date.now()}`);
+        const content = await r.json();
+        return { slug, content };
+      } catch { return { slug, content: { baslik: slug } }; }
+    }));
+    
+    if (items.length === 0) {
+      document.getElementById('editorBody').innerHTML = `
+        <div class="notice">Henüz ${isHizmet ? 'hizmet' : 'yazı'} yok. Yukarıdan "+ Yeni" ile ekleyin.</div>`;
+      return;
+    }
+    
+    // Sıralı göster
+    items.sort((a, b) => {
+      if (isHizmet) return (a.content.sira || '99').localeCompare(b.content.sira || '99');
+      return (b.content.tarih || '').localeCompare(a.content.tarih || '');
+    });
+    
+    let html = '';
+    items.forEach(item => {
+      const c = item.content;
+      const title = c.baslik || item.slug;
+      const meta = isHizmet ? `Sıra: ${c.sira || '?'}` : `${c.kategori || ''} · ${c.tarih_goster || c.tarih || ''}`;
+      html += `<div class="item-row">
+        <div class="info">
+          <div class="title">${esc(title)}</div>
+          <div class="meta">${esc(meta)} · URL: /${section}/${item.slug}.html</div>
+        </div>
+        <div class="actions-row">
+          <button onclick="editItem('${section}','${item.slug}')">✏️ Düzenle</button>
+          <button class="delete-btn" onclick="deleteItem('${section}','${item.slug}','${escAttr(title)}')">🗑️ Sil</button>
+        </div>
+      </div>`;
+    });
+    document.getElementById('editorBody').innerHTML = html;
+  } catch (e) {
+    document.getElementById('editorBody').innerHTML = `<p style="color:#dc2626">Hata: ${e.message}</p>`;
+  }
+}
+
+async function newItem(section) {
+  currentSection = section;
+  currentMode = 'new';
+  currentSlug = null;
+  const isHizmet = section === 'hizmetler';
+  
+  // Yeni boş şablon
+  currentData = isHizmet ? {
+    slug: '', sira: '07', baslik: '', ikon: 'scale',
+    seo_baslik: '', seo_aciklama: '',
+    kisa_aciklama: '', alt_basliklar: [''], giris: '',
+    icerik: [{tip:'p', metin:'İçerik buraya yazılır.'}]
+  } : {
+    slug: '', baslik: '', kategori: 'Aile Hukuku', ikon: 'doc',
+    tarih: new Date().toISOString().split('T')[0],
+    tarih_goster: 'Güncel — 2026',
+    ozet: '', seo_aciklama: '',
+    icerik: [{tip:'p', metin:'Yazı içeriği buraya...'}]
+  };
+  
+  renderItemEditor(section);
+}
+
+async function editItem(section, slug) {
+  currentSection = section;
+  currentMode = 'edit';
+  currentSlug = slug;
+  
+  document.getElementById('editorBody').innerHTML = '<p style="color:#9ca3af"><span class="loader"></span>Yükleniyor...</p>';
+  document.getElementById('editorView').scrollTop = 0;
+  
+  try {
+    const res = await fetch(`/data/${section}/${slug}.json?t=${Date.now()}`);
+    currentData = await res.json();
+    renderItemEditor(section);
+  } catch (e) {
+    document.getElementById('editorBody').innerHTML = `<p style="color:#dc2626">Yüklenemedi: ${e.message}</p>`;
+  }
+}
+
+function renderItemEditor(section) {
+  const isHizmet = section === 'hizmetler';
+  const d = currentData;
+  document.getElementById('editorTitle').textContent = currentMode === 'new'
+    ? (isHizmet ? '+ Yeni Hizmet' : '+ Yeni Yazı')
+    : (isHizmet ? '✏️ Hizmet Düzenle' : '✏️ Yazı Düzenle');
+  document.getElementById('editorDescription').textContent = isHizmet ? 'Hizmet detaylarını düzenleyin' : 'Blog yazısını düzenleyin';
+  document.getElementById('editorHeaderActions').innerHTML = `<button class="btn btn-secondary" onclick="openList('${section}')">← Listeye Dön</button>`;
+  document.getElementById('saveBar').style.display = 'flex';
+  
+  let html = '';
+  if (isHizmet) {
+    html = `
+      <div class="form-grid">
+        <div class="form-field"><label>Başlık</label>
+          <input data-key="baslik" value="${escAttr(d.baslik)}" placeholder="Aile Hukuku"></div>
+        <div class="form-field"><label>Sıra (01, 02, ...)</label>
+          <input data-key="sira" value="${escAttr(d.sira)}" placeholder="07"></div>
+      </div>
+      <div class="form-grid">
+        <div class="form-field"><label>URL Adresi (slug)</label>
+          <input data-key="slug" value="${escAttr(d.slug)}" placeholder="yeni-hukuk-alani"
+                 ${currentMode === 'edit' ? 'readonly style="background:#f5f7fa;color:#9ca3af"' : ''}>
+          <div class="hint">${currentMode === 'edit' ? 'URL değiştirilemez' : 'Otomatik oluşur: yeni-hukuk-alani'}</div>
+        </div>
+        <div class="form-field"><label>İkon</label>
+          <select data-key="ikon">
+            ${['scale','users','shield','briefcase','grid','home','package','doc'].map(v=>
+              `<option value="${v}" ${d.ikon===v?'selected':''}>${v}</option>`).join('')}
+          </select></div>
+      </div>
+      <div class="form-field"><label>Kısa Açıklama (Karttaki Metin)</label>
+        <textarea data-key="kisa_aciklama">${esc(d.kisa_aciklama)}</textarea></div>
+      <div class="form-field"><label>Alt Başlıklar (Karttaki Madde Listesi)</label>
+        <div id="alt_basliklar_list">${(d.alt_basliklar||[]).map((b,i)=>`
+          <div class="repeater-item" style="padding:12px">
+            <div class="item-num">Madde ${i+1}
+              <button class="remove-btn" onclick="removeItem('alt_basliklar',${i})">✕</button>
+            </div>
+            <input data-key="alt_basliklar[${i}]" value="${escAttr(b)}">
+          </div>`).join('')}</div>
+        <button class="add-item-btn" onclick="addAltBaslik()">+ Madde Ekle</button>
+      </div>
+      <div class="form-field"><label>Detay Sayfası Giriş Paragrafı</label>
+        <textarea data-key="giris">${esc(d.giris)}</textarea></div>
+      <div class="form-field"><label>SEO Sayfa Başlığı (Google için)</label>
+        <input data-key="seo_baslik" value="${escAttr(d.seo_baslik || '')}"></div>
+      <div class="form-field"><label>SEO Açıklaması</label>
+        <textarea data-key="seo_aciklama">${esc(d.seo_aciklama || '')}</textarea></div>
+    `;
+  } else {
+    html = `
+      <div class="form-field"><label>Yazı Başlığı</label>
+        <input data-key="baslik" value="${escAttr(d.baslik)}" placeholder="Boşanma Davası Süreci"></div>
+      <div class="form-grid">
+        <div class="form-field"><label>URL Adresi (slug)</label>
+          <input data-key="slug" value="${escAttr(d.slug)}" placeholder="bosanma-sureci"
+                 ${currentMode === 'edit' ? 'readonly style="background:#f5f7fa;color:#9ca3af"' : ''}>
+        </div>
+        <div class="form-field"><label>Kategori</label>
+          <select data-key="kategori">
+            ${['Aile Hukuku','Ceza Hukuku','İş Hukuku','İcra Hukuku','Kira Hukuku','Gayrimenkul Hukuku','Ticaret Hukuku','Miras Hukuku'].map(v=>
+              `<option value="${v}" ${d.kategori===v?'selected':''}>${v}</option>`).join('')}
+          </select></div>
+      </div>
+      <div class="form-grid">
+        <div class="form-field"><label>Tarih</label>
+          <input type="date" data-key="tarih" value="${escAttr(d.tarih)}"></div>
+        <div class="form-field"><label>Tarih Görünümü</label>
+          <input data-key="tarih_goster" value="${escAttr(d.tarih_goster)}"
+                 placeholder="Güncel — 2026"></div>
+      </div>
+      <div class="form-field"><label>İkon</label>
+        <select data-key="ikon">
+          ${['doc','users','shield','briefcase','grid','home','package'].map(v=>
+            `<option value="${v}" ${d.ikon===v?'selected':''}>${v}</option>`).join('')}
+        </select></div>
+      <div class="form-field"><label>Kısa Özet (Kart Açıklaması)</label>
+        <textarea data-key="ozet">${esc(d.ozet)}</textarea></div>
+      <div class="form-field"><label>SEO Açıklaması</label>
+        <textarea data-key="seo_aciklama">${esc(d.seo_aciklama || '')}</textarea></div>
+    `;
+  }
+  
+  // İçerik bölümü
+  html += `
+    <h3 style="font-family:'Cormorant Garamond',serif;font-size:22px;margin:30px 0 14px;font-weight:600;border-top:1px solid rgba(11,31,58,0.08);padding-top:24px">📄 İçerik</h3>
+    <div id="icerik_list">${(d.icerik||[]).map((b,i)=>renderContentBlock(b,i)).join('')}</div>
+    <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:12px">
+      <button class="add-item-btn" style="flex:1;min-width:120px" onclick="addBlock('p')">+ Paragraf</button>
+      <button class="add-item-btn" style="flex:1;min-width:120px" onclick="addBlock('h2')">+ Büyük Başlık</button>
+      <button class="add-item-btn" style="flex:1;min-width:120px" onclick="addBlock('h3')">+ Alt Başlık</button>
+      <button class="add-item-btn" style="flex:1;min-width:120px" onclick="addBlock('list')">+ Liste</button>
+      <button class="add-item-btn" style="flex:1;min-width:120px" onclick="addBlock('callout')">+ Önemli Not</button>
+      <button class="add-item-btn" style="flex:1;min-width:120px" onclick="addBlock('info')">+ Bilgi Kutusu</button>
+    </div>
+  `;
+  
+  document.getElementById('editorBody').innerHTML = html;
+  
+  // Başlık değişince otomatik slug oluştur (yeni öğe için)
+  if (currentMode === 'new') {
+    const titleInput = document.querySelector('[data-key="baslik"]');
+    const slugInput = document.querySelector('[data-key="slug"]');
+    if (titleInput && slugInput) {
+      titleInput.addEventListener('input', () => {
+        if (!slugInput.dataset.userModified) {
+          slugInput.value = slugify(titleInput.value);
+        }
+      });
+      slugInput.addEventListener('input', () => { slugInput.dataset.userModified = '1'; });
+    }
+  }
+}
+
+function renderContentBlock(block, idx) {
+  const t = block.tip;
+  if (t === 'h2') {
+    return `<div class="repeater-item">
+      <div class="item-num">Büyük Başlık (H2)
+        <button class="remove-btn" onclick="removeContentBlock(${idx})">✕</button>
+      </div>
+      <input data-key="icerik[${idx}].metin" value="${escAttr(block.metin)}">
+      <input type="hidden" data-key="icerik[${idx}].tip" value="h2">
+    </div>`;
+  }
+  if (t === 'h3') {
+    return `<div class="repeater-item">
+      <div class="item-num">Alt Başlık (H3)
+        <button class="remove-btn" onclick="removeContentBlock(${idx})">✕</button>
+      </div>
+      <input data-key="icerik[${idx}].metin" value="${escAttr(block.metin)}">
+      <input type="hidden" data-key="icerik[${idx}].tip" value="h3">
+    </div>`;
+  }
+  if (t === 'p') {
+    return `<div class="repeater-item">
+      <div class="item-num">Paragraf
+        <button class="remove-btn" onclick="removeContentBlock(${idx})">✕</button>
+      </div>
+      <textarea data-key="icerik[${idx}].metin" style="min-height:90px">${esc(block.metin)}</textarea>
+      <div class="hint">HTML kullanabilirsiniz</div>
+      <input type="hidden" data-key="icerik[${idx}].tip" value="p">
+    </div>`;
+  }
+  if (t === 'list') {
+    return `<div class="repeater-item">
+      <div class="item-num">Madde Listesi
+        <button class="remove-btn" onclick="removeContentBlock(${idx})">✕</button>
+      </div>
+      <textarea data-key="icerik[${idx}]._ogeler_text" style="min-height:120px" placeholder="Her satıra bir madde yazın">${esc((block.ogeler||[]).join('\n'))}</textarea>
+      <div class="hint">Her satıra bir madde — Enter ile yeni satır</div>
+      <input type="hidden" data-key="icerik[${idx}].tip" value="list">
+    </div>`;
+  }
+  if (t === 'callout') {
+    return `<div class="repeater-item">
+      <div class="item-num">Önemli Not (Altın Çizgi)
+        <button class="remove-btn" onclick="removeContentBlock(${idx})">✕</button>
+      </div>
+      <textarea data-key="icerik[${idx}].metin" style="min-height:70px">${esc(block.metin)}</textarea>
+      <input type="hidden" data-key="icerik[${idx}].tip" value="callout">
+    </div>`;
+  }
+  if (t === 'info') {
+    return `<div class="repeater-item">
+      <div class="item-num">Bilgi Kutusu (Koyu Mavi)
+        <button class="remove-btn" onclick="removeContentBlock(${idx})">✕</button>
+      </div>
+      <div class="form-field"><label>Başlık</label>
+        <input data-key="icerik[${idx}].baslik" value="${escAttr(block.baslik)}"></div>
+      <div class="form-field"><label>Metin</label>
+        <textarea data-key="icerik[${idx}].metin">${esc(block.metin)}</textarea></div>
+      <input type="hidden" data-key="icerik[${idx}].tip" value="info">
+    </div>`;
+  }
+  return '';
+}
+
+function collectContentBlocks() {
+  // List bloklarındaki text'i ogeler dizisine çevir
+  document.querySelectorAll('[data-key$="._ogeler_text"]').forEach(ta => {
+    const baseKey = ta.dataset.key.replace('._ogeler_text', '');
+    const lines = ta.value.split('\n').map(l => l.trim()).filter(l => l);
+    setNested(currentData, baseKey + '.ogeler', lines);
+  });
+}
+
+function addBlock(type) {
+  collectCurrentData();
+  collectContentBlocks();
+  if (!currentData.icerik) currentData.icerik = [];
+  
+  let newBlock = { tip: type };
+  if (type === 'p') newBlock.metin = 'Paragraf içeriği...';
+  else if (type === 'h2') newBlock.metin = 'Büyük Başlık';
+  else if (type === 'h3') newBlock.metin = 'Alt Başlık';
+  else if (type === 'list') newBlock.ogeler = ['Madde 1', 'Madde 2'];
+  else if (type === 'callout') newBlock.metin = 'Önemli not metni';
+  else if (type === 'info') { newBlock.baslik = 'Başlık'; newBlock.metin = 'Bilgi metni'; }
+  
+  currentData.icerik.push(newBlock);
+  renderItemEditor(currentSection);
+}
+
+function removeContentBlock(idx) {
+  if (!confirm('Bu içerik bloğunu silmek istediğinize emin misiniz?')) return;
+  collectCurrentData();
+  collectContentBlocks();
+  currentData.icerik.splice(idx, 1);
+  renderItemEditor(currentSection);
+}
+
+function addAltBaslik() {
+  collectCurrentData();
+  if (!currentData.alt_basliklar) currentData.alt_basliklar = [];
+  currentData.alt_basliklar.push('Yeni madde');
+  renderItemEditor(currentSection);
+}
+
+// ===== SİL (hizmet veya blog) =====
+async function deleteItem(section, slug, title) {
+  showModal(
+    `${section === 'hizmetler' ? 'Hizmet' : 'Yazı'} Silinecek`,
+    `"${title}" başlıklı içeriği kalıcı olarak silmek istediğinize emin misiniz? Bu işlem geri alınamaz.`,
+    async () => {
+      try {
+        const res = await fetch('/api/delete', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({
+            path: `data/${section}/${slug}.json`,
+            auth: sessionStorage.getItem('admin_auth')
+          })
+        });
+        if (res.ok) {
+          alert('✅ Silindi! Site 1-2 dakika içinde güncellenecek.');
+          openList(section);
+        } else {
+          const err = await res.json();
+          alert('❌ Silinemedi: ' + (err.error || 'Bilinmeyen hata'));
+        }
+      } catch (e) {
+        alert('❌ Hata: ' + e.message);
+      }
+    }
+  );
+}
+
+// ===== KAYDET =====
+async function saveContent() {
+  const btn = document.getElementById('saveBtn');
+  const status = document.getElementById('saveStatus');
+  
+  collectCurrentData();
+  collectContentBlocks();
+  
+  // Temizleme: _ogeler_text anahtarlarını sil
+  if (currentData.icerik) {
+    currentData.icerik.forEach(b => { delete b._ogeler_text; });
+  }
+  
+  // Hizmet/Blog için slug zorunlu
+  if ((currentSection === 'hizmetler' || currentSection === 'blog') &&
+      (currentMode === 'new' || currentMode === 'edit')) {
+    if (!currentData.slug || !currentData.baslik) {
+      alert('Başlık ve URL adresi (slug) zorunludur!');
+      return;
+    }
+    currentSlug = currentData.slug;
+  }
+  
+  btn.disabled = true;
+  btn.innerHTML = '<span class="loader"></span>Kaydediliyor...';
+  status.classList.remove('show', 'error');
+  
+  try {
+    let path;
+    if (currentSection === 'iletisim' || currentSection === 'hakkimda' || currentSection === 'anasayfa') {
+      path = `data/ayarlar/${currentSection}.json`;
+    } else if (currentSection === 'hizmetler' || currentSection === 'blog') {
+      path = `data/${currentSection}/${currentSlug}.json`;
+    } else {
+      path = `data/${currentSection}.json`;
+    }
+    
+    const res = await fetch('/api/save', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({
+        path: path,
+        content: currentData,
+        auth: sessionStorage.getItem('admin_auth')
+      })
+    });
+    
+    if (res.ok) {
+      status.textContent = '✅ Başarıyla kaydedildi! Site 1-2 dakika içinde güncellenecek.';
+      status.classList.add('show');
+      btn.disabled = false;
+      btn.innerHTML = '💾 Kaydet ve Yayınla';
+      if (currentMode === 'new') {
+        currentMode = 'edit';
+        setTimeout(() => openList(currentSection), 1500);
+      }
+      setTimeout(() => status.classList.remove('show'), 6000);
+    } else {
+      const err = await res.json();
+      throw new Error(err.error || 'Sunucu hatası');
+    }
+  } catch (e) {
+    status.textContent = '❌ Kaydedilemedi: ' + e.message;
+    status.classList.add('show', 'error');
+    btn.disabled = false;
+    btn.innerHTML = '💾 Kaydet ve Yayınla';
+  }
+}
+
+function setNested(obj, path, value) {
+  const parts = path.replace(/\[(\d+)\]/g, '.$1').split('.');
+  let current = obj;
+  for (let i = 0; i < parts.length - 1; i++) {
+    if (current[parts[i]] === undefined) current[parts[i]] = isNaN(parts[i+1]) ? {} : [];
+    current = current[parts[i]];
+  }
+  current[parts[parts.length - 1]] = value;
+}
+
+function closeEditor() {
+  document.getElementById('mainView').style.display = 'block';
+  document.getElementById('editorView').classList.remove('active');
+  document.getElementById('saveBar').style.display = 'flex';
+  currentSection = null;
+  currentData = null;
+  currentSlug = null;
+  currentMode = null;
+}
+</script>
+
+</body>
+</html>

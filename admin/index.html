@@ -1,14 +1,196 @@
 <!DOCTYPE html>
 <html lang="tr">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Yönetim Paneli | AS Hukuk Ofisi</title>
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='10' fill='%230B1F3A'/><text x='50%25' y='54%25' text-anchor='middle' font-family='Georgia,serif' font-size='34' font-weight='700' fill='%23B8985A' dominant-baseline='middle'>M</text></svg>" />
-  <meta name="robots" content="noindex,nofollow" />
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Giriş | AS Hukuk Ofisi Yönetim</title>
+<meta name="robots" content="noindex,nofollow" />
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='10' fill='%230B1F3A'/><text x='50%25' y='54%25' text-anchor='middle' font-family='Georgia,serif' font-size='34' font-weight='700' fill='%23B8985A' dominant-baseline='middle'>M</text></svg>" />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: 'Manrope', sans-serif;
+    background: linear-gradient(135deg, #0B1F3A 0%, #1a3158 100%);
+    min-height: 100vh;
+    display: grid;
+    place-items: center;
+    padding: 20px;
+    color: #0B1F3A;
+  }
+  .login-box {
+    background: #F4F0E8;
+    padding: 50px 40px;
+    border-radius: 18px;
+    box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+    max-width: 420px;
+    width: 100%;
+  }
+  .logo {
+    width: 70px;
+    height: 70px;
+    background: #0B1F3A;
+    border-radius: 14px;
+    display: grid;
+    place-items: center;
+    margin: 0 auto 24px;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 38px;
+    font-weight: 700;
+    color: #B8985A;
+  }
+  h1 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 30px;
+    text-align: center;
+    margin-bottom: 6px;
+    color: #0B1F3A;
+  }
+  .subtitle {
+    text-align: center;
+    font-size: 13px;
+    color: #6b7280;
+    margin-bottom: 32px;
+    letter-spacing: 0.5px;
+  }
+  label {
+    display: block;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    margin-bottom: 8px;
+    color: #6b7280;
+  }
+  input {
+    width: 100%;
+    padding: 14px 16px;
+    font-size: 15px;
+    border: 1.5px solid rgba(11,31,58,0.15);
+    border-radius: 10px;
+    background: #fff;
+    font-family: inherit;
+    margin-bottom: 20px;
+    transition: all 0.2s;
+  }
+  input:focus {
+    outline: none;
+    border-color: #B8985A;
+    box-shadow: 0 0 0 3px rgba(184,152,90,0.15);
+  }
+  button {
+    width: 100%;
+    padding: 15px;
+    background: #0B1F3A;
+    color: #B8985A;
+    border: none;
+    border-radius: 10px;
+    font-family: inherit;
+    font-size: 15px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    cursor: pointer;
+    transition: all 0.2s;
+    margin-top: 8px;
+  }
+  button:hover { background: #1a3158; transform: translateY(-1px); }
+  button:active { transform: translateY(0); }
+  button:disabled { opacity: 0.6; cursor: not-allowed; }
+  .error {
+    background: #fee;
+    color: #c00;
+    padding: 12px 14px;
+    border-radius: 8px;
+    font-size: 13px;
+    margin-bottom: 18px;
+    display: none;
+    border-left: 3px solid #c00;
+  }
+  .error.show { display: block; }
+  .info-note {
+    text-align: center;
+    font-size: 11px;
+    color: #9ca3af;
+    margin-top: 24px;
+    letter-spacing: 0.5px;
+  }
+</style>
 </head>
 <body>
-  <script src="https://identity.netlify.com/v1/netlify-identity-widget.js"></script>
-  <script src="https://unpkg.com/decap-cms@^3.0.0/dist/decap-cms.js"></script>
+<div class="login-box">
+  <div class="logo">M</div>
+  <h1>Yönetim Paneli</h1>
+  <p class="subtitle">AS Hukuk Ofisi · Av. Mehmet Akif Tamer</p>
+  <div class="error" id="error">Hatalı kullanıcı adı veya şifre.</div>
+  <form id="loginForm">
+    <label for="username">Kullanıcı Adı</label>
+    <input type="text" id="username" name="username" required autocomplete="username" autofocus />
+    
+    <label for="password">Şifre</label>
+    <input type="password" id="password" name="password" required autocomplete="current-password" />
+    
+    <button type="submit" id="loginBtn">Giriş Yap</button>
+  </form>
+  <p class="info-note">© AS Hukuk Ofisi · Yetkisiz erişim yasaktır</p>
+</div>
+
+<script>
+// Çok basit şifre koruması - hash kontrolü
+// Bu güvenlik için "süper güvenli" değil ama kişisel admin paneline yeter
+
+const VALID_USERS = {
+  // Kullanıcı: mehmet  | Şifre: akif2026
+  // Kullanıcı: admin   | Şifre: as2026
+  "mehmet": "217e26a03564b79b65ee89bb35bda56d8475a45559c3f7be5e19f8401a2699a8",
+  "admin":  "1bf2ebc018f8e6a4f8b69bbbadb8fa75c5968be536399999aa922839b009919c"
+};
+
+// SHA-256 hash fonksiyonu
+async function sha256(text) {
+  const buffer = new TextEncoder().encode(text);
+  const hashBuffer = await crypto.subtle.digest('SHA-256', buffer);
+  return Array.from(new Uint8Array(hashBuffer))
+    .map(b => b.toString(16).padStart(2, '0'))
+    .join('');
+}
+
+document.getElementById('loginForm').addEventListener('submit', async (e) => {
+  e.preventDefault();
+  const username = document.getElementById('username').value.trim().toLowerCase();
+  const password = document.getElementById('password').value;
+  const errorBox = document.getElementById('error');
+  const btn = document.getElementById('loginBtn');
+  
+  btn.disabled = true;
+  btn.textContent = 'Kontrol ediliyor...';
+  errorBox.classList.remove('show');
+  
+  try {
+    const hash = await sha256(password);
+    
+    if (VALID_USERS[username] && VALID_USERS[username] === hash) {
+      // Başarılı giriş - token oluştur ve sessionStorage'a kaydet
+      const sessionToken = await sha256(username + ':' + Date.now() + ':' + password);
+      sessionStorage.setItem('admin_auth', sessionToken);
+      sessionStorage.setItem('admin_user', username);
+      sessionStorage.setItem('admin_login_time', Date.now().toString());
+      
+      // Panel sayfasına yönlendir
+      window.location.href = 'panel.html';
+    } else {
+      errorBox.classList.add('show');
+      btn.disabled = false;
+      btn.textContent = 'Giriş Yap';
+      document.getElementById('password').value = '';
+    }
+  } catch (err) {
+    errorBox.textContent = 'Bir hata oluştu, tekrar deneyin.';
+    errorBox.classList.add('show');
+    btn.disabled = false;
+    btn.textContent = 'Giriş Yap';
+  }
+});
+</script>
 </body>
 </html>
