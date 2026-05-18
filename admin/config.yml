@@ -1,6 +1,6 @@
 backend:
   name: github
-  repo: KULLANICI_ADIN/avukatmehmetakiftamer
+  repo: seyfettin38 /avukatmehmetakiftamer
   branch: main
 
 media_folder: "assets/uploads"
