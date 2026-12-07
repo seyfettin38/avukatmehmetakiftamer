@@ -1,16 +1,16 @@
 {
   "slug": "gayrimenkul-kira",
   "sira": "05",
-  "baslik": "Gayrimenkul & Kira Hukuku",
+  "baslik": "Tapu İptal, Tescil & Gayrimenkul Hukuku",
   "ikon": "home",
-  "seo_baslik": "Kayseri Gayrimenkul & Kira Avukatı | Av. Mehmet Akif Tamer",
-  "seo_aciklama": "Kayseri'de gayrimenkul ve kira hukuku: tapu iptali, tahliye, kira tespit, kat mülkiyeti, imar.",
-  "kisa_aciklama": "Tapu işlemleri, kira uyuşmazlıkları, tahliye davaları ve imar/kentsel dönüşüm süreçleri.",
+  "seo_baslik": "Tapu İptal ve Tescil & Gayrimenkul Hukuku | Av. Mehmet Akif Tamer",
+  "seo_aciklama": "Kayseri'de muris muvazaası nedeniyle tapu iptal ve tescil davaları, ortaklığın giderilmesi, kat karşılığı inşaat ve kira tahliye uyuşmazlıklarında hukuki destek.",
+  "kisa_aciklama": "Muris muvazaası (mirastan mal kaçırma) nedeniyle tapu iptal ve tescil, ortaklığın giderilmesi, kat karşılığı inşaat ve kira tahliye davalarında hukuki temsil.",
   "alt_basliklar": [
-    "Tapu iptali ve tescili",
-    "Tahliye ve kira tespit",
-    "Kat mülkiyeti uyuşmazlıkları",
-    "İmar ve ecrimisil"
+    "Tapu İptal ve Tescil Davaları",
+    "Muris Muvazaası (Mirastan Mal Kaçırma)",
+    "Ortaklığın Giderilmesi (İzale-i Şuyu)",
+    "Kira Tespit ve Tahliye Davaları"
   ],
   "giris": "Tapu, kira, tahliye, kat mülkiyeti ve imar uyuşmazlıklarında bireysel ve kurumsal müvekkillere kapsamlı hukuki danışmanlık ve dava takibi.",
   "icerik": [
