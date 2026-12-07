@@ -1,0 +1,51 @@
+{
+  "slug": "muris-muvazaasi-tapu-iptal-tescil-yargitay-kararlari",
+  "baslik": "Muris Muvazaası (Mirastan Mal Kaçırma) Tapu İptal ve Tescil Davası: 2026 Yargıtay Kararları",
+  "kategori": "Gayrimenkul Hukuku",
+  "ikon": "home",
+  "tarih": "2026-12-06",
+  "tarih_goster": "Aralık 2026 · Emsal Karar İncelemesi",
+  "ozet": "Mirasbırakanın sağlığında taşınmazlarını diğer mirasçılardan mal kaçırmak amacıyla tapuda satış veya bakım sözleşmesi göstererek devretmesi halinde açılan tapu iptal ve tescil davalarında Yargıtay 1. Hukuk Dairesi'nin 2026 kriterleri.",
+  "seo_aciklama": "Muris muvazaası (mirastan mal kaçırma) nedeniyle tapu iptal ve tescil davası şartları, zamanaşımı ve Yargıtay 1. Hukuk Dairesi 2026 güncel emsal kararları.",
+  "icerik": [
+    {
+      "tip": "p",
+      "metin": "Uygulamada en sık karşılaşılan gayrimenkul ve miras uyuşmazlıklarının başında muris muvazaası (mirastan mal kaçırma) davaları gelmektedir. Mirasbırakanın gerçekte bağışlamak istediği bir taşınmazı, diğer mirasçıların ileride dava açmasını engellemek amacıyla tapuda satış veya ölünceye kadar bakma sözleşmesi gibi göstererek devretmesi halinde her bir mirasçı kendi miras payı oranında tapu iptal ve tescil davası açabilmektedir."
+    },
+    {
+      "tip": "h2",
+      "metin": "Mahkemeler Mal Kaçırma Kastını Hangi Kriterlerle Araştırır?"
+    },
+    {
+      "tip": "list",
+      "ogeler": [
+        "Devralan kişinin devir tarihindeki ekonomik durumu ve taşınmazı satın alabilecek alım gücünün bulunup bulunmadığı",
+        "Mirasbırakanın satış yapmasını gerektirecek gerçek bir nakit veya sağlık ihtiyacının olup olmadığı",
+        "Banka dekontları veya resmi ödeme kayıtlarıyla gerçek bir bedel ödenip ödenmediği",
+        "Mirasbırakanın devrettiği taşınmaz ile geride bıraktığı toplam malvarlığı arasındaki makul paylaştırma dengesi"
+      ]
+    },
+    {
+      "tip": "info",
+      "baslik": "Yargıtay 1. Hukuk Dairesi — E. 2025/5059, K. 2026/3395 (27.04.2026)",
+      "metin": "Yargıtay 1. Hukuk Dairesi yakın tarihli kararında; mirasbırakanın tek malvarlığı niteliğindeki taşınmazını diğer mirasçılardan mal kaçırma amacıyla oğluna satış göstererek devrettiğinin, gerçek bir satış bedeli ödenmediğinin ve devralanın alım gücünün bulunmadığının tespit edilmesi üzerine verilen miras payı oranında tapu iptal ve tescil kararını oy birliğiyle onamıştır."
+    },
+    {
+      "tip": "h2",
+      "metin": "Tapuda Bedelin Düşük Gösterilmesi Tek Başına Yeterli midir?"
+    },
+    {
+      "tip": "p",
+      "metin": "Türkiye'de tapu harçları nedeniyle satış bedelinin belediye rayici üzerinden düşük gösterilmesi yaygın bir alışkanlık olduğundan, Yargıtay yalnızca tapudaki bedel düşüklüğünü mal kaçırma kastının tek kanıtı saymamakta; mirasbırakanın geride bıraktığı diğer malvarlığını da bütüncül olarak incelemektedir."
+    },
+    {
+      "tip": "info",
+      "baslik": "Yargıtay 1. Hukuk Dairesi — E. 2026/253, K. 2026/4717 (15.06.2026)",
+      "metin": "Daire bu kararında; mirasbırakanın çocukları arasında ayrım veya husumet bulunmaması, dava konusu taşınmaz dışında mirasçılarına çok daha değerli 9 adet tam hisseli arsa ve tarla bırakması karşısında, sırf tapuda bedelin düşük gösterilmesinin muris muvazaasını kanıtlamayacağına hükmederek davanın reddi kararını onamıştır."
+    },
+    {
+      "tip": "callout",
+      "metin": "Muris muvazaasına dayalı tapu iptal ve tescil davaları mirasbırakanın vefatından sonra açılabilir ve herhangi bir zamanaşımı veya hak düşürücü süreye tabi değildir; ancak dava açılırken taşınmazın üçüncü kişilere devrini önlemek için mutlaka ihtiyati tedbir talep edilmelidir."
+    }
+  ]
+}
