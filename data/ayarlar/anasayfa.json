@@ -2,12 +2,24 @@
   "hero_eyebrow": "Kayseri Barosu · AS Hukuk Ofisi",
   "hero_baslik": "Hukukun her aşamasında, <span class=\"italic\">titiz</span> ve <span class=\"underline\">yanınızda.</span>",
   "hero_aciklama": "AS Hukuk Ofisi olarak; ceza, aile, iş, icra, gayrimenkul ve ticaret hukuku alanlarında Kayseri ve çevre illerde bireysel ve kurumsal müvekkillerimize profesyonel danışmanlık ve dava takibi hizmeti sunuyoruz.",
-  "hero_cta_1": "Ücretsiz Ön Görüşme",
+  "hero_cta_1": "Randevu ve İletişim",
   "hero_cta_2": "WhatsApp ile Yaz",
   "istatistikler": [
-    {"rakam": "2023", "ek": "·", "etiket": "Mezuniyet · Trabzon Üni."},
-    {"rakam": "6", "ek": "+", "etiket": "Uzmanlık Alanı"},
-    {"rakam": "100", "ek": "%", "etiket": "Gizlilik · Sadakat"}
+    {
+      "rakam": "2023",
+      "ek": "·",
+      "etiket": "Mezuniyet · Trabzon Üni."
+    },
+    {
+      "rakam": "7",
+      "ek": "+",
+      "etiket": "Çalışma Alanı"
+    },
+    {
+      "rakam": "100",
+      "ek": "%",
+      "etiket": "Gizlilik · Sadakat"
+    }
   ],
   "hizmetler_baslik": "Sunduğumuz <span class=\"italic\">hukuki hizmetler</span>",
   "hizmetler_aciklama": "AS Hukuk Ofisi olarak bireysel ve kurumsal müvekkillerimize hukukun farklı alanlarında bütüncül bir yaklaşımla danışmanlık ve dava takibi hizmeti sunuyoruz. Her dosya, kendi koşulları içinde özenle değerlendirilir."
