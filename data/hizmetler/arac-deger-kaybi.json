@@ -1,0 +1,73 @@
+{
+  "slug": "arac-deger-kaybi",
+  "sira": "07",
+  "baslik": "Araç Değer Kaybı & Sigorta Hukuku",
+  "ikon": "doc",
+  "seo_baslik": "Araç Değer Kaybı & Sigorta Hukuku — Kayseri | Av. Mehmet Akif Tamer",
+  "seo_aciklama": "Kayseri'de trafik kazası sonrası yeni dönem eksper raporunda düşük hesaplanan araç değer kaybı ödemelerine karşı fark tazminatı ve Sigorta Tahkim süreci.",
+  "kisa_aciklama": "Yeni dönem otomatik eksper raporlarında düşük hesaplanan araç değer kaybı ödemelerine itiraz, fark tazminatı ve Sigorta Tahkim Komisyonu başvuruları.",
+  "alt_basliklar": [
+    "Düşük Eksper Hesabına İtiraz & Fark Tazminatı",
+    "Sigorta Tahkim Komisyonu Başvuruları",
+    "Pert (Tam Hasar) Rayiç Bedel Uyuşmazlıkları",
+    "Ticari Araç Kazanç (Yatış) Kaybı Talepleri"
+  ],
+  "giris": "Trafik kazası sonrasında yeni dönem uygulamasıyla birlikte sigorta eksperleri hasar tespitiyle beraber araç değer kaybını da otomatik hesaplamakta ve sigorta şirketleri ödeme yapmaktadır. Ancak eksper raporunda aracın gerçek piyasa rayiç kaybının altında bir tutar belirlendiğinde, eksik kalan kısım (fark tazminatı) için hukuki başvuru hakkınız devam etmektedir.",
+  "icerik": [
+    {
+      "tip": "h2",
+      "metin": "Yeni Dönemde Araç Değer Kaybı Süreci Nasıl İşler?"
+    },
+    {
+      "tip": "p",
+      "metin": "Trafik Sigortası Genel Şartları'ndaki yeni dönem düzenlemesiyle birlikte, kaza sonrası yapılan hasar ihbarı doğrudan araç değer kaybı talebini de kapsamaktadır. Sistem üzerinden otomatik atanan sigorta eksperi, onarım bedeliyle birlikte araçtaki değer kaybını da aynı raporda hesaplamakta ve sigorta şirketi bu rapora istinaden ödeme yapmaktadır."
+    },
+    {
+      "tip": "h2",
+      "metin": "Eksper Düşük Hesapladıysa ve Sigorta Eksik Ödediyse Ne Yapılır?"
+    },
+    {
+      "tip": "p",
+      "metin": "Uygulamada otomatik hazırlanan eksper raporlarında aracın ikinci el piyasasındaki gerçek rayiç kaybını tam karşılamayan düşük tutarlar belirlenebilmektedir. Bu durumda araç sahiplerinin bilmesi gereken en kritik hukuki haklar şunlardır:"
+    },
+    {
+      "tip": "list",
+      "ogeler": [
+        "SBM sistemine girilen eksper raporuna bildirimden itibaren 3 iş günü içinde itiraz etme hakkı bulunmaktadır; ancak bu sürede itiraz edilmemiş olması bakiye gerçek zararınızı talep etme hakkınızı ortadan kaldırmaz.",
+        "Sigorta şirketinin hesabınıza yatırdığı düşük tutarı çekmiş veya kullanmış olmanız hak kaybı yaratmaz; yapılan ödeme hukuken kısmi ödeme niteliğindedir.",
+        "2918 sayılı Karayolları Trafik Kanunu m. 111 uyarınca, gerçek zararın açıkça altında kalan yetersiz anlaşmalar veya ödemeler karşısında bakiye fark tazminatı talep edilebilir."
+      ]
+    },
+    {
+      "tip": "info",
+      "baslik": "Gerçek Zarar İlkesi (Yargıtay Uygulaması)",
+      "metin": "Yargıtay 4. Hukuk Dairesi'nin yerleşik içtihatları uyarınca araç değer kaybı; şablon formüllerle değil, aracın kaza öncesi hasarsız ikinci el piyasa rayiç değeri ile onarım sonrası ikinci el rayiç değeri arasındaki gerçek fark esas alınarak belirlenmelidir."
+    },
+    {
+      "tip": "h2",
+      "metin": "Sigorta Tahkim Komisyonu ile Fark Tazminatı Başvurusu"
+    },
+    {
+      "tip": "p",
+      "metin": "Sigorta şirketinin yatırdığı tutar gerçek değer kaybının altında kaldığında, genel mahkemelere kıyasla çok daha hızlı sonuçlanan Sigorta Tahkim Komisyonu'na fark tazminatı başvurusu yapılmaktadır. Tahkim sürecinde atanan bağımsız makine mühendisi bilirkişi gerçek piyasa değer kaybını hesaplar; sigorta şirketinin daha önce ödediği düşük tutar mahsup edilerek kalan fark tazminatı yasal faiziyle birlikte tahsil edilir."
+    },
+    {
+      "tip": "callout",
+      "metin": "Ticari taksi, servis, nakliye veya kiralık araçlarda oluşan kazanç kaybı (araç mahrumiyet / yatış bedeli) zorunlu trafik sigortası kapsamı dışında olduğundan, doğrudan kusurlu aracın sürücüsü ve işletenine karşı genel mahkemelerde/icra takibi yoluyla talep edilmektedir."
+    },
+    {
+      "tip": "h2",
+      "metin": "Hizmet Kapsamımız"
+    },
+    {
+      "tip": "list",
+      "ogeler": [
+        "Otomatik eksper değer kaybı raporlarının incelenmesi ve SBM itiraz süreçleri",
+        "Sigorta şirketinin düşük ödemelerine karşı Sigorta Tahkim Komisyonu fark tazminatı başvuruları",
+        "Pert (tam hasar) araçlarda gerçek piyasa rayiç bedeli farkı başvuruları",
+        "Ticari araç kazanç kaybı ve ikame araç (araç mahrumiyet) bedeli takipleri",
+        "Ölümlü ve yaralanmalı trafik kazalarında maddi ve manevi tazminat davaları"
+      ]
+    }
+  ]
+}
