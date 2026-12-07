@@ -1,0 +1,49 @@
+{
+  "slug": "arac-deger-kaybi-dusuk-eksper-fark-tazminati",
+  "baslik": "Yeni Dönem Araç Değer Kaybı: Sigorta Eksperi Düşük Hesaplarsa Fark Tazminatı Nasıl Alınır?",
+  "kategori": "Ticaret Hukuku",
+  "ikon": "doc",
+  "tarih": "2026-12-07",
+  "tarih_goster": "Aralık 2026 · Emsal Karar & Rehber",
+  "ozet": "Yeni dönemde hasar dosyasıyla birlikte otomatik hesaplanan araç değer kaybı ödemelerinin piyasa rayicinin altında kalması halinde SBM itiraz süreci, kısmi ödeme kuralı ve Sigorta Tahkim Komisyonu fark tazminatı başvurusu.",
+  "seo_aciklama": "Araç değer kaybı yeni dönem eksper raporu düşük hesaplandıysa ne yapılır? Sigorta şirketinin eksik ödemesine karşı Sigorta Tahkim fark tazminatı ve Yargıtay kararları.",
+  "icerik": [
+    {
+      "tip": "p",
+      "metin": "Trafik Sigortası Genel Şartları'nda 1 Temmuz 2026 itibarıyla yürürlüğe giren yeni dönem düzenlemesiyle birlikte araç değer kaybı süreçleri köklü biçimde değişmiştir. Artık kaza sonrasında aracın onarımı için açılan hasar dosyası doğrudan değer kaybı talebini de kapsamakta; sistem üzerinden otomatik atanan sigorta eksperi hasar tespitiyle birlikte değer kaybını da aynı raporda hesaplamaktadır."
+    },
+    {
+      "tip": "h2",
+      "metin": "Sigorta Şirketi ve Eksper Değer Kaybını Düşük Hesapladıysa Ne Yapılmalı?"
+    },
+    {
+      "tip": "p",
+      "metin": "Yeni sistem ödeme hızını artırmış olsa da, uygulamada otomatik eksper raporlarında aracın ikinci el piyasasındaki gerçek rayiç düşüşünü yansıtmayan düşük tutarlar belirlenebilmektedir. Hesabına düşük değer kaybı ödemesi yatan araç sahiplerinin hakları ortadan kalkmamaktadır:"
+    },
+    {
+      "tip": "list",
+      "ogeler": [
+        "SBM sistemine yüklenen eksper raporuna bildirimden itibaren 3 iş günü içinde itiraz edilebilir; ancak bu süre kaçırılmış olsa dahi bakiye gerçek zarar için hukuki başvuru hakkı devam eder.",
+        "Sigorta şirketinin hesabınıza yatırdığı tutarı çekmek veya kullanmak hak kaybı doğurmaz; yatırılan bedel hukuken kısmi ödeme sayılır.",
+        "2918 sayılı Karayolları Trafik Kanunu m. 111 uyarınca, zararın gerçek tutarının açıkça altında kalan ödemeler veya anlaşmalar bakiye fark tazminatı talebine engel teşkil etmez."
+      ]
+    },
+    {
+      "tip": "info",
+      "baslik": "Yargıtay 4. Hukuk Dairesi — E. 2023/8660, K. 2024/8379 (01.10.2024)",
+      "metin": "\"Araçta meydana gelen değer kaybının; aracın serbest piyasa koşullarına göre kaza tarihi itibariyle hasarsız haldeki ikinci el rayiç değeri ile aracın yaşı, özellikleri, hasar miktarı ve hasarlı kısımların özelliği dikkate alınarak kazadan sonraki hasarlı halinin rayiç değeri tespit edilip bu iki miktar arasındaki azalmaya (farka) göre hesaplanması gerekir.\""
+    },
+    {
+      "tip": "h2",
+      "metin": "Sigorta Tahkim Komisyonu ile Fark Tazminatı Süreci"
+    },
+    {
+      "tip": "p",
+      "metin": "Sigorta şirketinin yatırdığı tutar piyasa rayicinin altında kaldığında, genel mahkemelere kıyasla çok daha kısa sürede sonuçlanan Sigorta Tahkim Komisyonu'na fark tazminatı başvurusu yapılabilmektedir. İlk hasar ihbarı ön başvuru şartını karşılamakla birlikte, dosyadaki eksper raporu, onarım fotoğrafları ve parça/boya kayıtları üzerinden bağımsız makine mühendisi bilirkişi gerçek değer kaybını hesaplar; sigortanın ödediği tutar düşülerek kalan fark tazminatına ve temerrüt faizine hükmedilir."
+    },
+    {
+      "tip": "callout",
+      "metin": "Araç değer kaybı ve bakiye fark tazminatı talepleri, zararın ve sorumlunun öğrenildiği tarihten itibaren 2 yıllık (her hâlükârda kaza tarihinden itibaren 10 yıllık) zamanaşımı süresine tabidir."
+    }
+  ]
+}
