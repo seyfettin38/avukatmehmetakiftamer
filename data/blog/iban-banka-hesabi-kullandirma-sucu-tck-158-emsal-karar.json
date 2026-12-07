@@ -1,0 +1,46 @@
+{
+  "slug": "iban-banka-hesabi-kullandirma-sucu-tck-158-emsal-karar",
+  "baslik": "Banka Hesabını ve IBAN Bilgilerini Başkasına Kullandırma Suçu: TCK 158/4 ve 2026 Yargıtay Kararı",
+  "kategori": "Ceza Hukuku",
+  "ikon": "shield",
+  "tarih": "2026-12-05",
+  "tarih_goster": "Aralık 2026 · Güncel Hukuk Gündemi",
+  "ozet": "Sosyal medya ilanları veya tanıdık ricasıyla banka ve kripto hesaplarını üçüncü kişilere kullandıran kişiler hakkında açılan ağır ceza davalarında TCK 158/4 yeni yasal düzenlemesi ve Yargıtay 11. Ceza Dairesi'nin Eylül 2026 tarihli emsal bozma kararı.",
+  "seo_aciklama": "Banka hesabını veya IBAN numarasını başkasına kullandırma suçu cezası, TCK 158/4 yeni düzenleme ve Yargıtay 11. Ceza Dairesi Eylül 2026 emsal bozma kararı.",
+  "icerik": [
+    {
+      "tip": "p",
+      "metin": "Son dönemde özellikle öğrenciler, iş arayan gençler veya tanıdıklarının ricasını kıramayan vatandaşlar arasında banka hesabını, mobil bankacılık şifresini veya kripto varlık hesabını üçüncü kişilere kullandırma nedeniyle açılan Ağır Ceza davalarında büyük artış yaşanmaktadır. Dolandırıcılık mağdurlarının paralarının bu hesaplar üzerinden geçirilmesi nedeniyle hesap sahipleri doğrudan nitelikli dolandırıcılık (TCK m. 158) suçlamasıyla karşı karşıya kalmaktadır."
+    },
+    {
+      "tip": "h2",
+      "metin": "Yeni TCK 158/4 Değerlendirmesi Neden Hayati Önem Taşıyor?"
+    },
+    {
+      "tip": "p",
+      "metin": "Ceza yargılamasında en kritik ayrım; hesap sahibinin mağduru arayan, kandıran asıl dolandırıcılık organizasyonuna bilerek iştirak edip etmediği yoksa eyleminin yalnızca banka veya kripto hesap bilgilerini başkasına vermekle sınırlı kalıp kalmadığı noktasında toplanmaktadır."
+    },
+    {
+      "tip": "info",
+      "baslik": "Yargıtay 11. Ceza Dairesi — E. 2026/4789, K. 2026/8143 (21.09.2026)",
+      "metin": "\"Sanığın suçun icrasına hesap kullandırmanın ötesinde bir katkısının bulunup bulunmadığının belirlenmesi, iştirakının banka ve kripto varlık hesaplarının kullanılmasını sağlayan bilgi veya araçları başkasına vermekle sınırlı kalıp kalmadığının 5237 sayılı Kanun'un 7/2. maddesi uyarınca aynı Kanun'un 158/4. maddesi kapsamında değerlendirilmesi... gerekirken eksik araştırma ile hüküm kurulması hukuka aykırı bulunmuştur.\""
+    },
+    {
+      "tip": "h2",
+      "metin": "Soruşturma ve Kovuşturmada Hangi Deliller Araştırılmalıdır?"
+    },
+    {
+      "tip": "list",
+      "ogeler": [
+        "Mağdurun aranmasında kullanılan GSM hatları ile sanığın kullandığı hattın HTS ve baz istasyonu karşılaştırması",
+        "Mobil bankacılık ve kripto borsası transferlerinin yapıldığı IP adresleri ve cihaz (IMEI / MAC) kayıtları",
+        "Hesabın hangi ilan, mesajlaşma veya yönlendirme üzerine verildiğini gösteren WhatsApp, Telegram ve ekran görüntüsü kayıtları",
+        "Sanığın hesap hareketlerinden kişisel haksız menfaat elde edip etmediği ve zincirleme suç koşullarının denetimi"
+      ]
+    },
+    {
+      "tip": "callout",
+      "metin": "Banka veya ödeme hesabı üzerinden şüpheli bir işlem geçtiğini fark eden veya ifadeye çağrılan kişilerin, delillerin eksiksiz toplanması ve TCK m. 158/4 lehe hükümlerinin doğru uygulanması için soruşturmanın ilk aşamasından itibaren müdafi desteği alması büyük önem taşımaktadır."
+    }
+  ]
+}
